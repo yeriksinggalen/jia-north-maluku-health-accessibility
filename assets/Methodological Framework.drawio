@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram id="jia-framework" name="Methodological Framework">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="Official tourism inventory&lt;br&gt;+ documented supplementary points" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f1fb;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="70" y="48" width="260" height="82" />
+        </mxCell>
+        <mxCell id="3" value="Health facility register&lt;br&gt;Hospitals and puskesmas" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f1fb;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="455" y="48" width="260" height="82" />
+        </mxCell>
+        <mxCell id="4" value="Island boundaries and&lt;br&gt;documented road network" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f1fb;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="840" y="48" width="260" height="82" />
+        </mxCell>
+        <mxCell id="5" value="Source reconciliation · deduplication · coordinate QA · reference dates" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="275" y="185" width="620" height="70" />
+        </mxCell>
+        <mxCell id="6" value="Same-island geographic proximity&lt;br&gt;Separate facility classes" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f3ed;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="100" y="324" width="350" height="84" />
+        </mxCell>
+        <mxCell id="7" value="Terrestrial network shortest distance&lt;br&gt;Connectivity and snapping checks" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5f3ed;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="720" y="324" width="350" height="84" />
+        </mxCell>
+        <mxCell id="8" value="Sensitivity analysis&lt;br&gt;Report coverage and unresolved records" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="410" y="470" width="350" height="84" />
+        </mxCell>
+        <mxCell id="9" value="Destination-level and district/island summaries&lt;br&gt;Conditional public service planning priorities" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f1fb;strokeColor=#334155;strokeWidth=1.5;fontSize=15;fontFamily=Arial;fontColor=#14213d;align=center;verticalAlign=middle;spacing=8;">
+          <mxGeometry as="geometry" x="320" y="625" width="530" height="84" />
+        </mxCell>
+        <mxCell id="10" value="" edge="1" parent="1" source="2" target="5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="11" value="" edge="1" parent="1" source="3" target="5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="12" value="" edge="1" parent="1" source="4" target="5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="13" value="" edge="1" parent="1" source="5" target="6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="14" value="" edge="1" parent="1" source="5" target="7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="15" value="" edge="1" parent="1" source="6" target="8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="16" value="" edge="1" parent="1" source="7" target="8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="17" value="" edge="1" parent="1" source="8" target="9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=1.4;strokeColor=#334155;endArrow=block;endFill=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
