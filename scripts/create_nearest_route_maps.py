@@ -38,6 +38,7 @@ def render(kind,title,dist=None):
  con=layer(D/'Model Attachment Connectors.geojson',f'{scope} | off-road model connectors {title}',cond)
  ids={str(f['facility_id']) for f in routes.getFeatures()}
  fexpr='"facility_id" IN ('+','.join("'"+i+"'" for i in sorted(ids))+')' if ids else '1=0'
+ if dist=='Halmahera Utara':fexpr='"district" = \'Halmahera Utara\' AND "kind" = \' '+('General hospital' if kind=='hospital_general' else 'Puskesmas')+'\'';fexpr=fexpr.replace("' ","'")
  facilities=layer(fpath,f'{scope} | selected facilities {title}',fexpr)
  color_routes(routes)
  con.renderer().setSymbol(QgsLineSymbol.createSimple({'line_color':'#737f87','line_style':'dash','line_width':'.28'}))
@@ -45,7 +46,7 @@ def render(kind,title,dist=None):
  origins.setRenderer(QgsCategorizedSymbolRenderer("CASE WHEN status = 'modeled_network_distance' THEN 'modeled_network_distance' ELSE 'unresolved' END",cats))
  facilities.renderer().setSymbol(symbol_marker('#1d3557','square',3.3))
  if dist:pt_label(origins)
- n=origins.featureCount();k=routes.featureCount();assert k==con.featureCount();assert n>0
+ n=origins.featureCount();k=routes.featureCount();assert k==con.featureCount();assert n>0 or dist=='Halmahera Utara'
  lay=QgsPrintLayout(prj);lay.initializeDefaults();lay.pageCollection().page(0).setPageSize('A4',QgsLayoutItemPage.Landscape)
  fname=f'{scope} - {title}';lay.setName(fname)
  label(lay,'NORTH MALUKU | NEAREST HEALTH FACILITY ROUTE ATLAS',10,7,277,6,9,True,'#0b726b')
@@ -53,6 +54,8 @@ def render(kind,title,dist=None):
  m=QgsLayoutItemMap(lay);lay.addLayoutItem(m);m.attemptMove(QgsLayoutPoint(10,32));m.attemptResize(QgsLayoutSize(197,151));m.setCrs(crs)
  m.setLayers([facilities,origins,con,routes,boundary]);m.setKeepLayerSet(True)
  if not dist: ext=QgsCoordinateTransform(boundary.crs(),crs,prj).transformBoundingBox(boundary.extent());ext.scale(1.07)
+ elif not n:
+  district_feature=next(f for f in boundary.getFeatures() if f['district']==dist);ext=QgsCoordinateTransform(boundary.crs(),crs,prj).transformBoundingBox(district_feature.geometry().boundingBox());ext.scale(1.13)
  else:
   ext=QgsCoordinateTransform(origins.crs(),crs,prj).transformBoundingBox(origins.extent())
   if k:ext.combineExtentWith(QgsCoordinateTransform(routes.crs(),crs,prj).transformBoundingBox(routes.extent()))
@@ -62,11 +65,11 @@ def render(kind,title,dist=None):
  m.zoomToExtent(ext);m.setBackgroundColor(QColor('#eaf4f7'));m.setFrameEnabled(True);m.setFrameStrokeColor(QColor('#91a9a9'))
  label(lay,'N ↑',13,35,18,8,14,True)
  sb=QgsLayoutItemScaleBar(lay);sb.setStyle('Single Box');sb.setLinkedMap(m);sb.applyDefaultSize();sb.setUnits(Qgis.DistanceUnit.Kilometers);sb.setUnitsPerSegment(50 if not dist else (10 if ext.width()>40000 else 2 if ext.width()>12000 else 1));sb.setNumberOfSegments(2);sb.setNumberOfSegmentsLeft(0);sb.setUnitLabel('km');sb.setFont(QFont('Arial',8));lay.addLayoutItem(sb);sb.attemptMove(QgsLayoutPoint(15,171))
- label(lay,f'{k} / {n}',214,34,73,18,28,True,'#0b726b')
- label(lay,'origins with modeled routes',214,53,73,7,10,True)
- label(lay,f'{n-k} unresolved (not absence)',214,62,73,8,9)
+ label(lay,f'{k} / {n}' if n else 'N/A',214,34,73,18,28,True,'#0b726b')
+ label(lay,'origins with modeled routes' if n else 'Not assessed: no source origins',214,53,73,7,10,True)
+ label(lay,f'{n-k} unresolved (not absence)' if n else f'{facilities.featureCount()} verified facility locations',214,62,73,8,9)
  leg=QgsLayoutItemLegend(lay);leg.setTitle('Route distance and status');leg.setAutoUpdateModel(False);tree=leg.model().rootGroup();tree.removeAllChildren()
- for l,nm in [(routes,'Total modeled distance'),(origins,'Origin status'),(facilities,'Selected facility'),(con,'Attachment gap (modeled)')]: node=tree.addLayer(l);node.setName(nm)
+ for l,nm in [(routes,'Total modeled distance'),(origins,'Origin status'),(facilities,'Selected facility' if n else 'Verified facility (context)'),(con,'Attachment gap (modeled)')]: node=tree.addLayer(l);node.setName(nm)
  leg.setStyleFont(QgsLegendStyle.SymbolLabel,QFont('Arial',8));leg.setStyleFont(QgsLegendStyle.Group,QFont('Arial',8));lay.addLayoutItem(leg);leg.attemptMove(QgsLayoutPoint(213,75))
  label(lay,'Expanded inventory | 250 m attachment.\nSame-land-part, undirected road model.\nNo ferry or maritime transport.\nNot observed journeys or clinical guidance.',213,158,77,24,8)
  label(lay,'Source: SISParnas and Kemenkes (2026); OSM road network © OpenStreetMap contributors, ODbL 1.0. Context: geoBoundaries IDN ADM2 (2020), CC BY 3.0 IGO.',10,187,277,6,7)
@@ -74,7 +77,7 @@ def render(kind,title,dist=None):
  prj.layoutManager().addLayout(lay);ex=QgsLayoutExporter(lay);st=QgsLayoutExporter.ImageExportSettings();st.dpi=170
  out=O/(fname+'.png');assert ex.exportToImage(str(out),st)==QgsLayoutExporter.Success;print('EXPORT',out.name,n,k,flush=True)
  return {'file':out.name,'district':scope,'facility_class':kind,'origin_count':n,'modeled_count':k}
-districts=sorted({r['district'] for r in data if r['kind']=='Tourism destination'})
+districts=sorted({r['district'] for r in data if r['kind']=='Tourism destination'}|{'Halmahera Utara'})
 res=[]
 for kind,title in [('hospital_general','Nearest General Hospital'),('puskesmas','Nearest Puskesmas')]:
  res.append(render(kind,title))

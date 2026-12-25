@@ -12,4 +12,6 @@ This public companion provides study-location facts, author-derived point-level 
 - No manuscript, standalone bibliography, source PDFs, similarity report or original restricted analytical geometry is included. DOI links in the literature evidence matrix identify the sources reviewed. See [point data and source license notes](data/Point%20Source%20and%20License%20Notes.md).
 
 ## Nearest health facility route atlas
-[Interactive routes and 20 original QGIS layouts](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes). Route shapes and 202 origin-service status records are downloadable; OSM-derived road paths are ODbL 1.0. See [route source and license notes](data/Route%20Source%20and%20License.md).
+[Interactive routes and 22 original QGIS layouts](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes). Route shapes and 202 origin-service status records are downloadable; OSM-derived road paths are ODbL 1.0. See [route source and license notes](data/Route%20Source%20and%20License.md).
+
+Halmahera Utara: archived SISParnas 2026 returned no destination records; both facility maps are marked not assessed, showing two hospitals and eight matched Puskesmas as context only.
