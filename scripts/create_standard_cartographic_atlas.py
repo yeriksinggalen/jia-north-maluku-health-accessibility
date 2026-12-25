@@ -1,4 +1,4 @@
-"""JIA native cartographic layouts, modeled on the user's JWL publication atlas.
+"""JIA native cartographic layouts using a double frame and boxed right-side title, legend, scale, north and locator panels.
 Muted offline OSM vector context (not a live tile screenshot), geographic graticule,
 graphic north, representative scale ratio/bar, two locators, legible map symbols,
 stable numbered source index. Analysis is unchanged; open indicative map boundary.
@@ -35,8 +35,10 @@ if highlight.featureCount()==0:
  highlight.setSubsetString('"code" = \'ID_MU\'')
 assert highlight.featureCount()==1,highlight.featureCount()
 highlight.renderer().setSymbol(fill('#0f766d','#224d4a','.35'))
-boundary=layer(U,'Indicative district boundaries');boundary.renderer().setSymbol(fill('219,235,226,74','#466c70','.26'))
-district_labels=boundary.clone();prj.addMapLayer(district_labels);district_labels.setName('District labels');district_labels.renderer().setSymbol(QgsFillSymbol.createSimple({'color':'transparent','outline_style':'no'}));labelfeatures(district_labels,'district',8,'#315b58',True)
+boundary=layer(U,'Indicative district boundaries');district_colors=['#e7dbed','#f7e3c1','#dbead2','#d7e7f0','#eddce0','#dbe8e0','#e6e3c8','#d9dfeb','#f0dfc8','#dfebed']
+district_names=sorted({str(f['district']) for f in boundary.getFeatures()})
+cat(boundary,'district',[(n,fill(c,'#5e696c','.24'),n) for n,c in zip(district_names,district_colors)])
+district_labels=boundary.clone();prj.addMapLayer(district_labels);district_labels.setName('District labels');district_labels.setRenderer(QgsSingleSymbolRenderer(QgsFillSymbol.createSimple({'color':'transparent','outline_style':'no'})));labelfeatures(district_labels,'district',8,'#315b58',True)
 # The map base uses an openly licensed local render of OSM vector features, not downloaded web tiles.
 landuse=layer(OSM,'OSM land cover','gis_osm_landuse_a_free',sql='"fclass" IN (\'forest\',\'scrub\',\'orchard\',\'grass\',\'residential\',\'farmland\',\'park\',\'industrial\',\'meadow\')')
 cat(landuse,'fclass',[(k,fill(c,c,'0'),k) for k,c in {'forest':'#dbe6d2','scrub':'#e6ebd7','orchard':'#e0e8d3','grass':'#e8eddc','residential':'#e8e3db','farmland':'#f0e9d7','park':'#dce8d5','industrial':'#e7ddd9','meadow':'#e9efdc'}.items()])
@@ -47,7 +49,7 @@ streams=layer(OSM,'OSM waterways','gis_osm_waterways_free',sql='"fclass" IN (\'r
 towns=layer(OSM,'OSM towns','gis_osm_places_free',sql='"fclass" IN (\'city\',\'town\')');towns.renderer().setSymbol(mark('#9ba8a5','circle',.8,'#ffffff'));labelfeatures(towns,'name',8,'#6a7878')
 villages=layer(OSM,'OSM villages','gis_osm_places_free',sql='"fclass" = \'village\'');villages.renderer().setSymbol(mark('#a7aca6','circle',.6,'#ffffff'));labelfeatures(villages,'name',6,'#8b9693')
 # Use the province portion of open context outlines to provide ground fill underneath land use.
-backland=boundary.clone();prj.addMapLayer(backland);backland.setName('Land surface context');backland.renderer().setSymbol(fill('#f3f1e7','#9aafac','.10'))
+backland=boundary.clone();prj.addMapLayer(backland);backland.setName('Land surface context');backland.setRenderer(QgsSingleSymbolRenderer(fill('#f3f1e7','#9aafac','.10')));boundary.setOpacity(.52);backland.setOpacity(1)
 # Index stable IDs by geographical ordering and original SISParnas IDs.
 public=list(csv.DictReader((W/'Verified Study Locations.csv').open()))
 orig=sorted([r for r in public if r['kind']=='Tourism destination'],key=lambda r:(r['district'],r['name'].casefold(),r['id']))
@@ -119,23 +121,56 @@ index=[]
 def render(folder,fn,title,subtitle,top_layers,leg,metric,subline,extent=None,detail=False,source='SISParnas and Kemenkes (2026); OpenStreetMap contributors (archived December 2026).'):
  out=O/folder;out.mkdir(exist_ok=True)
  lay=QgsPrintLayout(prj);lay.initializeDefaults();lay.pageCollection().page(0).setPageSize('A4',QgsLayoutItemPage.Landscape);lay.setName(folder+' | '+fn)
- label(lay,title,9,7,280,13,17,True);label(lay,subtitle,9,20,280,8,9,c='#546c73')
- m=mapitem(lay,9,32,193,145,extent or provext,top_layers+base_layers(detail and max((extent or provext).width(),(extent or provext).height())<.85))
+ def pos(item,x,y,w,h):
+  lay.addLayoutItem(item);item.attemptMove(QgsLayoutPoint(x,y));item.attemptResize(QgsLayoutSize(w,h));return item
+ def rect(x,y,w,h,linew='.20',color='255,255,255,0'):
+  q=QgsLayoutItemShape(lay);q.setShapeType(QgsLayoutItemShape.Rectangle);q.setSymbol(fill(color,'#353535',linew));return pos(q,x,y,w,h)
+ def txt(t,x,y,w,h,sz=8,bold=False,center=False):
+  q=QgsLayoutItemLabel(lay);q.setText(t);font=QFont('Arial');font.setPointSizeF(sz);font.setBold(bold);q.setFont(font);q.setFontColor(QColor('#202d31'));q.setMarginX(0);q.setMarginY(0);q.setHAlign(Qt.AlignmentFlag.AlignHCenter if center else Qt.AlignmentFlag.AlignLeft);q.setVAlign(Qt.AlignmentFlag.AlignVCenter);return pos(q,x,y,w,h)
+ # Double outer frame and consistent right-side box hierarchy.
+ rect(3,3,291,204,'.38');rect(4.3,4.3,288.4,201.4,'.18')
+ m=mapitem(lay,18,10,194,191,extent or provext,top_layers+base_layers(detail and max((extent or provext).width(),(extent or provext).height())<.85), '#eaf3f6')
+ m.setFrameStrokeColor(QColor('#353535'));m.setFrameStrokeWidth(QgsLayoutMeasurement(.23))
  span=m.extent().width();step=next((v for v in [1/600,1/300,1/120,1/60,2/60,3/60,5/60,10/60,.25,.5,1,2,5] if v>=span/6),5)
- grid(m,step);scale(lay,m,extent or provext)
- pic=QgsLayoutItemPicture(lay);lay.addLayoutItem(pic);pic.attemptMove(QgsLayoutPoint(65,183));pic.attemptResize(QgsLayoutSize(10,12));pic.setPicturePath(arrowfile)
- label(lay,f'Scale 1:{round(m.scale()):,}',78,185,48,8,8)
- label(lay,metric,207,33,80,9,12,True,'#0b726b');label(lay,subline,207,42,80,9,7)
- lg=legend(lay,leg,51)
- label(lay,'Indonesia locator',207,116,80,6,8,True);ins=mapitem(lay,207,123,80,24,QgsRectangle(95,-11,141,6.5),[highlight,national],'#f1f5f4')
- label(lay,'North Maluku / study extent',207,148,80,6,8,True);loc=mapitem(lay,207,155,80,25,provext,[boundary,backland],'#e8f1f3')
- if detail:
-  overview=QgsLayoutItemMapOverview('Study extent',loc);overview.setLinkedMap(m);overview.setFrameSymbol(QgsFillSymbol.createSimple({'color':'0,0,0,0','outline_color':'#b7483a','outline_width':'.55'}));loc.overviews().addOverview(overview)
- else:
-  overview=QgsLayoutItemMapOverview('Map extent',loc);overview.setLinkedMap(m);overview.setFrameSymbol(QgsFillSymbol.createSimple({'color':'0,0,0,0','outline_color':'#b7483a','outline_width':'.45'}));loc.overviews().addOverview(overview)
- label(lay,'WGS 84 / EPSG:4326 | WGS 84 geographic graticule | Indicative context: geoBoundaries IDN ADM2 (2020), CC BY 3.0 IGO.',9,197,280,5,7)
- label(lay,source+' | Basemap: muted archived OSM vectors, © contributors, ODbL. Locator: OSM.',9,203,280,5,7)
- # Scale bars and legends checked visually against the previous JWL standard.
+ g=m.grid();g.setEnabled(True);g.setCrs(crs);g.setIntervalX(step);g.setIntervalY(step);g.setStyle(QgsLayoutItemMapGrid.FrameAnnotationsOnly);g.setFrameStyle(QgsLayoutItemMapGrid.ExteriorTicks);g.setFrameWidth(.6);g.setAnnotationEnabled(True);g.setAnnotationPrecision(0 if step>=1/60 else 1);g.setAnnotationFormat(QgsLayoutItemMapGrid.DegreeMinute);g.setAnnotationFont(QFont('Arial',7));g.setAnnotationFontColor(QColor('#353535'));g.setAnnotationFrameDistance(.9)
+ for side in [QgsLayoutItemMapGrid.Top,QgsLayoutItemMapGrid.Left]:
+  g.setAnnotationPosition(QgsLayoutItemMapGrid.OutsideMapFrame,side);g.setAnnotationDirection(QgsLayoutItemMapGrid.Horizontal,side)
+ for side in [QgsLayoutItemMapGrid.Bottom,QgsLayoutItemMapGrid.Right]:g.setAnnotationDisplay(QgsLayoutItemMapGrid.HideAll,side)
+ X=216;W=73
+ rect(X,7,W,196);rect(X,7,W,26)
+ import textwrap
+ scope,short=(title.split(': ',1) if ': ' in title else ('North Maluku',title))
+ head='\n'.join(textwrap.wrap(short.upper(),29,break_long_words=False))
+ txt(head,X+1,8,W-2,10,9.3 if len(short)<40 else 8.7,True,True)
+ txt(scope.upper()+(' · INDONESIA' if scope=='North Maluku' else ' · NORTH MALUKU'),X+1,19,W-2,5,7.6,True,True)
+ txt(metric,X+1,25,W-2,6,8,False,True)
+ rect(X,33,W,24)
+ pic=QgsLayoutItemPicture(lay);pos(pic,X+3,39,12,13);pic.setPicturePath(arrowfile);pic.setLinkedMap(m);txt('N',X+5,34,7,4,7.8,True,True)
+ target=m.extent().width()*111*.09;unit=max([v for v in [.1,.2,.5,1,2,5,10,20,25,50,100,200] if v<=target] or [.05])
+ sc=QgsLayoutItemScaleBar(lay);sc.setStyle('Single Box');sc.setLinkedMap(m);sc.applyDefaultSize();sc.setUnits(Qgis.DistanceUnit.Kilometers);sc.setUnitsPerSegment(unit);sc.setNumberOfSegments(2);sc.setNumberOfSegmentsLeft(0);sc.setUnitLabel(' km');sc.setFont(QFont('Arial',7));sc.setHeight(2);pos(sc,X+21,37,46,9)
+ txt(f'Scale 1:{round(m.scale()):,}',X+21,46,W-24,5,7.5);txt('WGS 84 (EPSG:4326); geographic grid',X+21,51,W-23,5,6.3)
+ # Same boxed legend and two locator panels as JKI, with explicit screening meaning.
+ rect(X,57,W,64);txt('LEGEND',X+2,58,W-4,6,9,True)
+ lg=QgsLayoutItemLegend(lay);lg.setTitle('');lg.setAutoUpdateModel(False);tree=lg.model().rootGroup();tree.removeAllChildren()
+ for lyr,n in leg:tree.addLayer(lyr).setName(n)
+ lg.setStyleFont(QgsLegendStyle.SymbolLabel,QFont('Arial',7));lg.setStyleFont(QgsLegendStyle.Group,QFont('Arial',7,QFont.Weight.Bold));lg.setStyleFont(QgsLegendStyle.Subgroup,QFont('Arial',7,QFont.Weight.Bold));lg.setSymbolWidth(4);lg.setSymbolHeight(2.2);lg.setBoxSpace(1)
+ for style in [QgsLegendStyle.Symbol,QgsLegendStyle.SymbolLabel,QgsLegendStyle.Group,QgsLegendStyle.Subgroup]:
+  lg.setStyleMargin(style,QgsLegendStyle.Top,.55);lg.setStyleMargin(style,QgsLegendStyle.Bottom,.25)
+ lay.addLayoutItem(lg);lg.attemptMove(QgsLayoutPoint(X+2,64))
+ if folder=='Manuscript' and fn.startswith('01'):
+  txt('Administrative districts (indicative)',X+2,84,W-4,5,7.2,True)
+  for j,(name,color) in enumerate(zip(district_names,district_colors)):
+   col=j//5;row=j%5; xx=X+2+col*35;yy=90+row*4.25
+   rect(xx,yy,4,2.6,'.12',color);txt(name,xx+5,yy-.7,29,4,6.1)
+
+ txt('\n'.join(textwrap.wrap(subline,48,break_long_words=False)),X+2,112,W-4,8,6.4)
+ rect(X,121,W,25);txt('LOCATION WITHIN INDONESIA',X+1,122,W-2,4,7.3,True,True);ins=mapitem(lay,X+3,127,W-6,17,QgsRectangle(95,-11,141,6.5),[highlight,national],'#eaf3f6');ins.setFrameStrokeColor(QColor('#353535'))
+ rect(X,146,W,25);txt('LOCATION WITHIN NORTH MALUKU',X+1,147,W-2,4,7.3,True,True);loc=mapitem(lay,X+3,152,W-6,17,provext,[boundary,backland],'#eaf3f6');loc.setFrameStrokeColor(QColor('#353535'))
+ overview=QgsLayoutItemMapOverview('Map extent',loc);overview.setLinkedMap(m);overview.setFrameSymbol(QgsFillSymbol.createSimple({'color':'0,0,0,0','outline_color':'#b7483a','outline_width':'.48'}));loc.overviews().addOverview(overview)
+ rect(X,171,W,32);txt('DATA SOURCES AND NOTES',X+2,172,W-4,5,8.3,True)
+ src=source.replace(' (2026);',' (2026);').replace('analytical land mask: archived BIG.','analytic mask: archived BIG.')
+ note=src+' Boundary: geoBoundaries 2020, CC BY 3.0 IGO (indicative). Basemap and locator: archived OSM vectors, © contributors, ODbL 1.0.'
+ txt('\n'.join(textwrap.wrap(note,55,break_long_words=False)),X+2,178,W-4,23,6.4)
  prj.layoutManager().addLayout(lay);st=QgsLayoutExporter.ImageExportSettings();st.dpi=int(os.getenv('JIA_MAP_DPI','185'));target=out/(fn+'.png')
  assert QgsLayoutExporter(lay).exportToImage(str(target),st)==QgsLayoutExporter.Success
  print('EXPORT',folder,fn,'scale',round(m.scale()),'legend height',lg.sizeWithUnits().height(),flush=True)

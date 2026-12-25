@@ -1,6 +1,6 @@
 # QGIS cartographic input notes
 
-The standardized QGIS maps use the public data in this repository, plus separately obtained archived OSM cartographic context. Run with QGIS Python bindings (tested with QGIS 4.4) and a headless Qt platform where appropriate. This rendering script does not re-run the accessibility model or require the archived BIG analytical land mask.
+The standardized double-frame QGIS maps with boxed right-hand information panels use the public data in this repository, plus separately obtained archived OSM cartographic context. Run with QGIS Python bindings (tested with QGIS 4.4) and a headless Qt platform where appropriate. This rendering script does not re-run the accessibility model or require the archived BIG analytical land mask.
 
 - `North Maluku Open Boundaries Aggregated.geojson`: ten district boundaries derived from geoBoundaries gbOpen IDN ADM2 (2020), BPS/WFP/OCHA, CC BY 3.0 IGO. Filtered by district name and joined to public summary counts. See the detailed map-source note for links and license.
 - `Route Map Specifications.json`: map scope/facility class, verified origin count, and modeled count for all 22 primary route layouts.
