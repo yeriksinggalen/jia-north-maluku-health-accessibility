@@ -10,3 +10,6 @@ This public companion provides study-location facts, author-derived point-level 
 - Conditional district medians for fewer than three modeled origins remain suppressed to preserve the manuscript reporting convention. Point-level modeled results are separately available for reproducibility.
 - The Python scripts require separately obtained and authorized input geometries and verified facility/origin identifiers. They do not reproduce the source databases. Scripts are provided for inspection and reproducibility.
 - No manuscript, standalone bibliography, source PDFs, similarity report or original restricted analytical geometry is included. DOI links in the literature evidence matrix identify the sources reviewed. See [point data and source license notes](data/Point%20Source%20and%20License%20Notes.md).
+
+## Nearest health facility route atlas
+[Interactive routes and 20 original QGIS layouts](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes). Route shapes and 202 origin-service status records are downloadable; OSM-derived road paths are ODbL 1.0. See [route source and license notes](data/Route%20Source%20and%20License.md).
