@@ -34,3 +34,10 @@
 @media(max-width:900px){.atlas-workspace{grid-template-columns:1fr}.atlas-selector{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.atlas-selector>*:first-child,.atlas-selector>p{grid-column:1/-1}.map-option{grid-template-columns:1fr}.map-option img{display:none}.select-arrow{display:none}.atlas-bars{grid-template-columns:1fr}}
 @media(max-width:480px){.atlas-selector{grid-template-columns:1fr}.map-option{grid-template-columns:52px 1fr 12px}.map-option img{display:block}.select-arrow{display:block}.atlas-heading h3{font-size:18px}.atlas-count{padding:8px 12px}.atlas-count strong{font-size:24px}.atlas-actions .button{width:100%}.atlas-bar-row{grid-template-columns:minmax(120px,1.1fr) minmax(50px,1fr) 24px;gap:7px}}
 @media(prefers-reduced-motion:reduce){.atlas-bar-track i,.map-option{transition:none}}
+.jia-filters{grid-template-columns:1.1fr 1.4fr .65fr 1fr auto}
+.district-panel-bar{display:grid;grid-template-columns:83px 1fr 30px;align-items:center;gap:9px;font-size:12px;margin:16px 0}.district-panel-bar strong{text-align:right}.district-panel-track{height:20px;border-radius:5px;background:#e3eae6;overflow:hidden}.district-panel-track i{height:100%;display:block;background:#318d85;border-radius:5px}.district-panel-bar:nth-child(2) .district-panel-track i{background:#a0b0b0}
+.point-atlas{margin-top:17px}#point-map{height:440px;border:1px solid var(--line);border-radius:12px;background:#edf6f5}.point-atlas td{white-space:normal}.point-atlas td:first-child{min-width:175px}.point-atlas td:last-child{min-width:170px}
+.literature-table{min-width:1400px}.literature-table td{min-width:210px;vertical-align:top;text-align:left;font-size:12px}.literature-table td:first-child{min-width:250px}
+@media(max-width:1000px){.jia-filters{grid-template-columns:1fr 1fr}.jia-filters button{grid-column:1/-1}}
+@media(max-width:580px){.jia-filters{grid-template-columns:1fr}#point-map{height:330px}.map-stage svg{width:100%;height:auto}}
+@media(max-width:780px){.topbar nav{flex-wrap:wrap;gap:7px 13px;justify-content:flex-start}.topbar .nav-shell{height:auto;min-height:66px;padding-bottom:8px}.topbar nav a{font-size:12px}}

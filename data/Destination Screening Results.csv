@@ -1,0 +1,910 @@
+id,district,facility_class,inventory_tier,snap_limit_m,status,network_m,geographic_m
+129265,Halmahera Barat,hospital_general,strict,100,modeled_network_distance,90089.44357645842,43052.40431276521
+109364,Halmahera Barat,hospital_general,strict,100,destination_snap_unresolved,,50979.875938963865
+41784,Halmahera Barat,hospital_general,strict,100,modeled_network_distance,88611.38020312897,36557.498971181194
+12276,Halmahera Barat,hospital_general,strict,100,modeled_network_distance,96868.88818175074,46568.62072806423
+41788,Halmahera Barat,hospital_general,strict,100,modeled_network_distance,89879.25153163206,43135.87934752585
+43127,Halmahera Barat,hospital_general,strict,100,modeled_network_distance,88017.93100737564,36507.5433075435
+119502,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,635.2578837987984
+119511,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,3634.942099204898
+109331,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,5438.622336399269
+109839,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,21707.541948872586
+117393,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,14025.494833062592
+121087,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,60760.00985170625
+119045,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,2816.9817435997015
+121782,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,5952.036185891574
+119462,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,6018.275313315681
+122439,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,7650.914052584281
+119457,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,5826.573529291374
+119460,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,5939.009488468554
+93909,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,11340.552065262427
+108566,Halmahera Selatan,hospital_general,strict,100,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,9853.244683867706
+120284,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,6577.680576786261
+109843,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,13347.439281302062
+119469,Halmahera Selatan,hospital_general,strict,100,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,strict,100,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,3765.7746072793157
+120435,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,3552.363631319506
+119784,Halmahera Selatan,hospital_general,strict,100,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,strict,100,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,5201.355078372666
+114337,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,3971.6420938341603
+120442,Halmahera Selatan,hospital_general,strict,100,destination_snap_unresolved,,4206.570941366057
+109844,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,9138.420605880288
+121061,Halmahera Selatan,hospital_general,strict,100,facility_snap_unresolved,,5395.354684284351
+44130,Halmahera Tengah,hospital_general,strict,100,disconnected_verified_network,,3969.6041008762763
+44127,Halmahera Tengah,hospital_general,strict,100,no_verified_facility_on_island,,
+46891,Halmahera Tengah,hospital_general,strict,100,no_verified_facility_on_island,,
+120469,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,86007.16414047925
+120500,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,78924.18586804648
+120509,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,94189.45128710491
+124465,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,87487.11219215357
+122751,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,64529.812321417645
+120475,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,144341.67318447802
+120551,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,78950.38590613072
+139758,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,90082.6025451568
+120972,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,59151.71507283305
+139128,Halmahera Timur,hospital_general,strict,100,modeled_network_distance,217951.5555916636,77769.78391790882
+124467,Halmahera Timur,hospital_general,strict,100,destination_snap_unresolved,,58984.234766695714
+120970,Halmahera Timur,hospital_general,strict,100,modeled_network_distance,228786.3793466883,60610.724646630435
+124102,Halmahera Timur,hospital_general,strict,100,modeled_network_distance,205067.967254208,86800.50986604666
+23476,Kepulauan Sula,hospital_general,strict,100,no_verified_facility_on_island,,
+43684,Kepulauan Sula,hospital_general,strict,100,no_verified_facility_on_island,,
+114439,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+114449,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+110913,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+111952,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+134773,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+1043,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+111968,Pulau Morotai,hospital_general,strict,100,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,strict,100,destination_snap_unresolved,,54100.17058492354
+130940,Pulau Taliabu,hospital_general,strict,100,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,strict,100,modeled_network_distance,18714.59911358783,9711.283054446312
+110787,Kota Ternate,hospital_general,strict,100,modeled_network_distance,2722.9486777778116,2204.1510845410257
+110917,Kota Ternate,hospital_general,strict,100,modeled_network_distance,674.4565557349082,627.1218956822862
+110974,Kota Ternate,hospital_general,strict,100,modeled_network_distance,3324.484131595982,3012.210413583438
+110910,Kota Ternate,hospital_general,strict,100,modeled_network_distance,2921.286586296308,2200.3527749913483
+109605,Kota Ternate,hospital_general,strict,100,destination_snap_unresolved,,3868.1506001356056
+111782,Kota Ternate,hospital_general,strict,100,modeled_network_distance,4915.285029817009,3520.8127598296483
+110796,Kota Ternate,hospital_general,strict,100,modeled_network_distance,1694.031700943823,1542.8264759356018
+110746,Kota Ternate,hospital_general,strict,100,modeled_network_distance,589.9497651318306,368.27670471755386
+110943,Kota Ternate,hospital_general,strict,100,modeled_network_distance,1462.7452426302777,1299.0893613394776
+110768,Kota Ternate,hospital_general,strict,100,modeled_network_distance,839.9853952138789,502.664848625087
+109615,Kota Ternate,hospital_general,strict,100,modeled_network_distance,626.3482692215607,430.261233433082
+22223,Kota Ternate,hospital_general,strict,100,modeled_network_distance,13965.776889595847,9206.403358058105
+111019,Kota Ternate,hospital_general,strict,100,destination_snap_unresolved,,9428.521795089751
+109599,Kota Ternate,hospital_general,strict,100,modeled_network_distance,5824.250801043557,3818.360634274148
+110632,Kota Ternate,hospital_general,strict,100,destination_snap_unresolved,,3445.5459319308306
+110760,Kota Ternate,hospital_general,strict,100,modeled_network_distance,757.9848046004213,453.00696474902094
+30644,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,8149.673204627736
+30653,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+45198,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,10560.977560126745
+45153,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+44804,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+30662,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+45961,Kota Tidore Kepulauan,hospital_general,strict,100,modeled_network_distance,15422.712779164709,11699.593659184093
+30677,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,5938.250636573916
+133948,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,10659.349535275534
+135064,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,24016.104362770227
+30581,Kota Tidore Kepulauan,hospital_general,strict,100,destination_snap_unresolved,,19073.58388826692
+30624,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+30630,Kota Tidore Kepulauan,hospital_general,strict,100,no_verified_facility_on_island,,
+129265,Halmahera Barat,hospital_general,strict,250,modeled_network_distance,90089.44357645842,43052.40431276521
+109364,Halmahera Barat,hospital_general,strict,250,destination_snap_unresolved,,50979.875938963865
+41784,Halmahera Barat,hospital_general,strict,250,modeled_network_distance,88611.38020312897,36557.498971181194
+12276,Halmahera Barat,hospital_general,strict,250,modeled_network_distance,96868.88818175074,46568.62072806423
+41788,Halmahera Barat,hospital_general,strict,250,modeled_network_distance,89879.25153163206,43135.87934752585
+43127,Halmahera Barat,hospital_general,strict,250,modeled_network_distance,88017.93100737564,36507.5433075435
+119502,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,635.2578837987984
+119511,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,3634.942099204898
+109331,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,5438.622336399269
+109839,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,21707.541948872586
+117393,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,14025.494833062592
+121087,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,60760.00985170625
+119045,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,2816.9817435997015
+121782,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,5952.036185891574
+119462,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,6018.275313315681
+122439,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,7650.914052584281
+119457,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,5826.573529291374
+119460,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,5939.009488468554
+93909,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,11340.552065262427
+108566,Halmahera Selatan,hospital_general,strict,250,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,9853.244683867706
+120284,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,6577.680576786261
+109843,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,13347.439281302062
+119469,Halmahera Selatan,hospital_general,strict,250,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,strict,250,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,3765.7746072793157
+120435,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,3552.363631319506
+119784,Halmahera Selatan,hospital_general,strict,250,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,strict,250,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,strict,250,destination_snap_unresolved,,5201.355078372666
+114337,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,3971.6420938341603
+120442,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,4206.570941366057
+109844,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,9138.420605880288
+121061,Halmahera Selatan,hospital_general,strict,250,facility_snap_unresolved,,5395.354684284351
+44130,Halmahera Tengah,hospital_general,strict,250,disconnected_verified_network,,3969.6041008762763
+44127,Halmahera Tengah,hospital_general,strict,250,no_verified_facility_on_island,,
+46891,Halmahera Tengah,hospital_general,strict,250,no_verified_facility_on_island,,
+120469,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,86007.16414047925
+120500,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,78924.18586804648
+120509,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,94189.45128710491
+124465,Halmahera Timur,hospital_general,strict,250,modeled_network_distance,204388.01356980755,87487.11219215357
+122751,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,64529.812321417645
+120475,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,144341.67318447802
+120551,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,78950.38590613072
+139758,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,90082.6025451568
+120972,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,59151.71507283305
+139128,Halmahera Timur,hospital_general,strict,250,modeled_network_distance,217951.5555916636,77769.78391790882
+124467,Halmahera Timur,hospital_general,strict,250,destination_snap_unresolved,,58984.234766695714
+120970,Halmahera Timur,hospital_general,strict,250,modeled_network_distance,228786.3793466883,60610.724646630435
+124102,Halmahera Timur,hospital_general,strict,250,modeled_network_distance,205067.967254208,86800.50986604666
+23476,Kepulauan Sula,hospital_general,strict,250,no_verified_facility_on_island,,
+43684,Kepulauan Sula,hospital_general,strict,250,no_verified_facility_on_island,,
+114439,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+114449,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+110913,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+111952,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+134773,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+1043,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+111968,Pulau Morotai,hospital_general,strict,250,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,strict,250,disconnected_verified_network,,54100.17058492354
+130940,Pulau Taliabu,hospital_general,strict,250,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,strict,250,modeled_network_distance,18714.59911358783,9711.283054446312
+110787,Kota Ternate,hospital_general,strict,250,modeled_network_distance,2722.9486777778116,2204.1510845410257
+110917,Kota Ternate,hospital_general,strict,250,modeled_network_distance,674.4565557349082,627.1218956822862
+110974,Kota Ternate,hospital_general,strict,250,modeled_network_distance,3324.484131595982,3012.210413583438
+110910,Kota Ternate,hospital_general,strict,250,modeled_network_distance,2921.286586296308,2200.3527749913483
+109605,Kota Ternate,hospital_general,strict,250,modeled_network_distance,5795.84283363564,3868.1506001356056
+111782,Kota Ternate,hospital_general,strict,250,modeled_network_distance,4915.285029817009,3520.8127598296483
+110796,Kota Ternate,hospital_general,strict,250,modeled_network_distance,1694.031700943823,1542.8264759356018
+110746,Kota Ternate,hospital_general,strict,250,modeled_network_distance,589.9497651318306,368.27670471755386
+110943,Kota Ternate,hospital_general,strict,250,modeled_network_distance,1462.7452426302777,1299.0893613394776
+110768,Kota Ternate,hospital_general,strict,250,modeled_network_distance,839.9853952138789,502.664848625087
+109615,Kota Ternate,hospital_general,strict,250,modeled_network_distance,626.3482692215607,430.261233433082
+22223,Kota Ternate,hospital_general,strict,250,modeled_network_distance,13965.776889595847,9206.403358058105
+111019,Kota Ternate,hospital_general,strict,250,destination_snap_unresolved,,9428.521795089751
+109599,Kota Ternate,hospital_general,strict,250,modeled_network_distance,5824.250801043557,3818.360634274148
+110632,Kota Ternate,hospital_general,strict,250,destination_snap_unresolved,,3445.5459319308306
+110760,Kota Ternate,hospital_general,strict,250,modeled_network_distance,757.9848046004213,453.00696474902094
+30644,Kota Tidore Kepulauan,hospital_general,strict,250,destination_snap_unresolved,,8149.673204627736
+30653,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+45198,Kota Tidore Kepulauan,hospital_general,strict,250,destination_snap_unresolved,,10560.977560126745
+45153,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+44804,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+30662,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+45961,Kota Tidore Kepulauan,hospital_general,strict,250,modeled_network_distance,15422.712779164709,11699.593659184093
+30677,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,strict,250,modeled_network_distance,7609.916056427873,5938.250636573916
+133948,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,strict,250,destination_snap_unresolved,,10659.349535275534
+135064,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,strict,250,destination_snap_unresolved,,24016.104362770227
+30581,Kota Tidore Kepulauan,hospital_general,strict,250,destination_snap_unresolved,,19073.58388826692
+30624,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+30630,Kota Tidore Kepulauan,hospital_general,strict,250,no_verified_facility_on_island,,
+129265,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,90089.44357645842,43052.40431276521
+109364,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,100258.94920075418,50979.875938963865
+41784,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,88611.38020312897,36557.498971181194
+12276,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,96868.88818175074,46568.62072806423
+41788,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,89879.25153163206,43135.87934752585
+43127,Halmahera Barat,hospital_general,strict,500,modeled_network_distance,88017.93100737564,36507.5433075435
+119502,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,1891.2680637791245,635.2578837987984
+119511,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,6830.067628767257,3634.942099204898
+109331,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,7796.565866946978,5438.622336399269
+109839,Halmahera Selatan,hospital_general,strict,500,destination_snap_unresolved,,21707.541948872586
+117393,Halmahera Selatan,hospital_general,strict,500,destination_snap_unresolved,,14025.494833062592
+121087,Halmahera Selatan,hospital_general,strict,500,destination_snap_unresolved,,60760.00985170625
+119045,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,4553.893056782835,2816.9817435997015
+121782,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,7829.242086718103,5952.036185891574
+119462,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,8036.036184338786,6018.275313315681
+122439,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,11463.800699476149,7650.914052584281
+119457,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,7655.397282898499,5826.573529291374
+119460,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,7869.128038542068,5939.009488468554
+93909,Halmahera Selatan,hospital_general,strict,500,destination_snap_unresolved,,11340.552065262427
+108566,Halmahera Selatan,hospital_general,strict,500,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,12324.908951039148,9853.244683867706
+120284,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,8816.25874171952,6577.680576786261
+109843,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,19829.84597153632,13347.439281302062
+119469,Halmahera Selatan,hospital_general,strict,500,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,strict,500,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,6091.1654507340045,3765.7746072793157
+120435,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,5155.985661666158,3552.363631319506
+119784,Halmahera Selatan,hospital_general,strict,500,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,strict,500,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,strict,500,destination_snap_unresolved,,5201.355078372666
+114337,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,5558.698927378911,3971.6420938341603
+120442,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,6391.892156528376,4206.570941366057
+109844,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,11006.96066950826,9138.420605880288
+121061,Halmahera Selatan,hospital_general,strict,500,modeled_network_distance,6847.213551239381,5395.354684284351
+44130,Halmahera Tengah,hospital_general,strict,500,disconnected_verified_network,,3969.6041008762763
+44127,Halmahera Tengah,hospital_general,strict,500,no_verified_facility_on_island,,
+46891,Halmahera Tengah,hospital_general,strict,500,no_verified_facility_on_island,,
+120469,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,86007.16414047925
+120500,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,78924.18586804648
+120509,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,94189.45128710491
+124465,Halmahera Timur,hospital_general,strict,500,modeled_network_distance,204388.01356980755,87487.11219215357
+122751,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,64529.812321417645
+120475,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,144341.67318447802
+120551,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,78950.38590613072
+139758,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,90082.6025451568
+120972,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,59151.71507283305
+139128,Halmahera Timur,hospital_general,strict,500,modeled_network_distance,217951.5555916636,77769.78391790882
+124467,Halmahera Timur,hospital_general,strict,500,destination_snap_unresolved,,58984.234766695714
+120970,Halmahera Timur,hospital_general,strict,500,modeled_network_distance,228786.3793466883,60610.724646630435
+124102,Halmahera Timur,hospital_general,strict,500,modeled_network_distance,205067.967254208,86800.50986604666
+23476,Kepulauan Sula,hospital_general,strict,500,no_verified_facility_on_island,,
+43684,Kepulauan Sula,hospital_general,strict,500,no_verified_facility_on_island,,
+114439,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+114449,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+110913,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+111952,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+134773,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+1043,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+111968,Pulau Morotai,hospital_general,strict,500,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,strict,500,disconnected_verified_network,,54100.17058492354
+130940,Pulau Taliabu,hospital_general,strict,500,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,strict,500,modeled_network_distance,18714.59911358783,9711.283054446312
+110787,Kota Ternate,hospital_general,strict,500,modeled_network_distance,2722.9486777778116,2204.1510845410257
+110917,Kota Ternate,hospital_general,strict,500,modeled_network_distance,674.4565557349082,627.1218956822862
+110974,Kota Ternate,hospital_general,strict,500,modeled_network_distance,3324.484131595982,3012.210413583438
+110910,Kota Ternate,hospital_general,strict,500,modeled_network_distance,2921.286586296308,2200.3527749913483
+109605,Kota Ternate,hospital_general,strict,500,modeled_network_distance,5795.84283363564,3868.1506001356056
+111782,Kota Ternate,hospital_general,strict,500,modeled_network_distance,4915.285029817009,3520.8127598296483
+110796,Kota Ternate,hospital_general,strict,500,modeled_network_distance,1694.031700943823,1542.8264759356018
+110746,Kota Ternate,hospital_general,strict,500,modeled_network_distance,589.9497651318306,368.27670471755386
+110943,Kota Ternate,hospital_general,strict,500,modeled_network_distance,1462.7452426302777,1299.0893613394776
+110768,Kota Ternate,hospital_general,strict,500,modeled_network_distance,839.9853952138789,502.664848625087
+109615,Kota Ternate,hospital_general,strict,500,modeled_network_distance,626.3482692215607,430.261233433082
+22223,Kota Ternate,hospital_general,strict,500,modeled_network_distance,13965.776889595847,9206.403358058105
+111019,Kota Ternate,hospital_general,strict,500,destination_snap_unresolved,,9428.521795089751
+109599,Kota Ternate,hospital_general,strict,500,modeled_network_distance,5824.250801043557,3818.360634274148
+110632,Kota Ternate,hospital_general,strict,500,destination_snap_unresolved,,3445.5459319308306
+110760,Kota Ternate,hospital_general,strict,500,modeled_network_distance,757.9848046004213,453.00696474902094
+30644,Kota Tidore Kepulauan,hospital_general,strict,500,destination_snap_unresolved,,8149.673204627736
+30653,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+45198,Kota Tidore Kepulauan,hospital_general,strict,500,destination_snap_unresolved,,10560.977560126745
+45153,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+44804,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+30662,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+45961,Kota Tidore Kepulauan,hospital_general,strict,500,modeled_network_distance,15422.712779164709,11699.593659184093
+30677,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,strict,500,modeled_network_distance,7609.916056427873,5938.250636573916
+133948,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,strict,500,destination_snap_unresolved,,10659.349535275534
+135064,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,strict,500,destination_snap_unresolved,,24016.104362770227
+30581,Kota Tidore Kepulauan,hospital_general,strict,500,destination_snap_unresolved,,19073.58388826692
+30624,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+30630,Kota Tidore Kepulauan,hospital_general,strict,500,no_verified_facility_on_island,,
+129265,Halmahera Barat,hospital_general,expanded,100,modeled_network_distance,6847.671644029669,5130.735581473223
+129265,Halmahera Barat,puskesmas,expanded,100,modeled_network_distance,8122.561421997523,4530.7167070445985
+109364,Halmahera Barat,hospital_general,expanded,100,destination_snap_unresolved,,11993.448180635607
+109364,Halmahera Barat,puskesmas,expanded,100,destination_snap_unresolved,,3657.392042740871
+41784,Halmahera Barat,hospital_general,expanded,100,modeled_network_distance,7105.65973263039,5783.711540820748
+41784,Halmahera Barat,puskesmas,expanded,100,modeled_network_distance,3041.9934280860803,2621.923481361432
+12276,Halmahera Barat,hospital_general,expanded,100,modeled_network_distance,12584.01895734565,7787.456161560391
+12276,Halmahera Barat,puskesmas,expanded,100,modeled_network_distance,1360.8014521920625,980.5446608040992
+41788,Halmahera Barat,hospital_general,expanded,100,modeled_network_distance,6637.479599203293,5315.650378690243
+41788,Halmahera Barat,puskesmas,expanded,100,modeled_network_distance,7912.369377171148,4518.872252437215
+43127,Halmahera Barat,hospital_general,expanded,100,modeled_network_distance,6512.210536877008,5432.3414231482075
+43127,Halmahera Barat,puskesmas,expanded,100,modeled_network_distance,2448.5442323327,2205.739909649629
+119502,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,635.2578837987984
+119502,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,3936.6186633639654
+119511,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,3634.942099204898
+119511,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,2276.223359647778
+109331,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,5438.622336399269
+109331,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,2378.1385495462187,2101.358486160456
+109839,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,21707.541948872586
+109839,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,15889.59065263351
+117393,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,14025.494833062592
+117393,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,12398.148720666179
+121087,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,60760.00985170625
+121087,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,55585.71184131489
+119045,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,2816.9817435997015
+119045,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,5191.759442124884
+121782,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,5952.036185891574
+121782,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,2410.814769317344,2209.6162209902855
+119462,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,6018.275313315681
+119462,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,2617.608866938026,2351.0960918808337
+122439,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,7650.914052584281
+122439,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,5418.764037874235
+119457,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,5826.573529291374
+119457,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,2236.9699654977403,2104.4519090610147
+119460,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,5939.009488468554
+119460,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,2450.7007211413083,2284.6744347763374
+93909,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,11340.552065262427
+93909,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,8126.135232877387
+108566,Halmahera Selatan,hospital_general,expanded,100,no_verified_facility_on_island,,
+108566,Halmahera Selatan,puskesmas,expanded,100,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,9853.244683867706
+117356,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,1897.2523615904872
+120284,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,6577.680576786261
+120284,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,3397.8314243187565,2550.0919544891267
+109843,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,13347.439281302062
+109843,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,10385.68165979344,6456.276874192444
+119469,Halmahera Selatan,hospital_general,expanded,100,no_verified_facility_on_island,,
+119469,Halmahera Selatan,puskesmas,expanded,100,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,expanded,100,no_verified_facility_on_island,,
+109334,Halmahera Selatan,puskesmas,expanded,100,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,3765.7746072793157
+121905,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,1837.6305933765768,1546.3354041647624
+120435,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,3552.363631319506
+120435,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,1186.4687766318527
+119784,Halmahera Selatan,hospital_general,expanded,100,no_verified_facility_on_island,,
+119784,Halmahera Selatan,puskesmas,expanded,100,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,expanded,100,no_verified_facility_on_island,,
+120313,Halmahera Selatan,puskesmas,expanded,100,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,5201.355078372666
+119434,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,3767.7603292121653
+114337,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,3971.6420938341603
+114337,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,1218.0608640353646,1001.1324506390797
+120442,Halmahera Selatan,hospital_general,expanded,100,destination_snap_unresolved,,4206.570941366057
+120442,Halmahera Selatan,puskesmas,expanded,100,destination_snap_unresolved,,1475.4268496036111
+109844,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,9138.420605880288
+109844,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,1562.796357765367,1186.5012645347615
+121061,Halmahera Selatan,hospital_general,expanded,100,facility_snap_unresolved,,5395.354684284351
+121061,Halmahera Selatan,puskesmas,expanded,100,modeled_network_distance,1366.2936471611417,955.3772935177346
+44130,Halmahera Tengah,hospital_general,expanded,100,disconnected_verified_network,,3969.6041008762763
+44130,Halmahera Tengah,puskesmas,expanded,100,modeled_network_distance,128639.41744923683,3946.8408322885157
+44127,Halmahera Tengah,hospital_general,expanded,100,no_verified_facility_on_island,,
+44127,Halmahera Tengah,puskesmas,expanded,100,modeled_network_distance,18756.567703363886,13271.883326296536
+46891,Halmahera Tengah,hospital_general,expanded,100,no_verified_facility_on_island,,
+46891,Halmahera Tengah,puskesmas,expanded,100,destination_snap_unresolved,,20009.31656502906
+120469,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,45220.59022197829
+120469,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,16358.530424838667
+120500,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,35685.34012023814
+120500,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,12594.716091112708
+120509,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,60791.26357017202
+120509,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,17937.891074024745
+124465,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,39553.24892047709
+124465,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,12911.187927647534
+122751,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,16761.537125211675
+122751,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,7763.272464757958
+120475,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,81671.96623330188
+120475,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,54881.88944555767
+120551,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,35998.59545037071
+120551,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,12907.617382627104
+139758,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,42389.40302107692
+139758,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,15766.060218437102
+120972,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,11203.061900782168
+120972,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,12250.12148137616
+139128,Halmahera Timur,hospital_general,expanded,100,modeled_network_distance,217951.5555916636,27011.095166064206
+139128,Halmahera Timur,puskesmas,expanded,100,modeled_network_distance,415.51017348783864,371.0774514432513
+124467,Halmahera Timur,hospital_general,expanded,100,destination_snap_unresolved,,11162.639066670572
+124467,Halmahera Timur,puskesmas,expanded,100,destination_snap_unresolved,,12425.376813755382
+120970,Halmahera Timur,hospital_general,expanded,100,modeled_network_distance,228786.3793466883,1273.1045760689792
+120970,Halmahera Timur,puskesmas,expanded,100,modeled_network_distance,4011.907222795462,2892.911756308142
+124102,Halmahera Timur,hospital_general,expanded,100,modeled_network_distance,205067.967254208,38926.6770426568
+124102,Halmahera Timur,puskesmas,expanded,100,modeled_network_distance,14245.346169072696,12279.125214848465
+23476,Kepulauan Sula,hospital_general,expanded,100,modeled_network_distance,7482.388727174333,6572.802247224514
+23476,Kepulauan Sula,puskesmas,expanded,100,modeled_network_distance,4392.588150224187,3727.9792401187547
+43684,Kepulauan Sula,hospital_general,expanded,100,modeled_network_distance,10105.08336296087,9239.417477668489
+43684,Kepulauan Sula,puskesmas,expanded,100,modeled_network_distance,2692.3471192642573,2550.7500734266355
+114439,Pulau Morotai,hospital_general,expanded,100,destination_snap_unresolved,,6185.513079997068
+114439,Pulau Morotai,puskesmas,expanded,100,destination_snap_unresolved,,4773.189251194456
+114449,Pulau Morotai,hospital_general,expanded,100,destination_snap_unresolved,,17621.667927769042
+114449,Pulau Morotai,puskesmas,expanded,100,destination_snap_unresolved,,3995.6188345060295
+110913,Pulau Morotai,hospital_general,expanded,100,no_verified_facility_on_island,,
+110913,Pulau Morotai,puskesmas,expanded,100,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,expanded,100,destination_snap_unresolved,,25255.48696553258
+114426,Pulau Morotai,puskesmas,expanded,100,destination_snap_unresolved,,2518.781447331406
+111952,Pulau Morotai,hospital_general,expanded,100,modeled_network_distance,9782.821818974558,6829.365286082113
+111952,Pulau Morotai,puskesmas,expanded,100,modeled_network_distance,1997.609995494718,1513.7760279830006
+134773,Pulau Morotai,hospital_general,expanded,100,modeled_network_distance,114897.73373977144,63211.83604000515
+134773,Pulau Morotai,puskesmas,expanded,100,modeled_network_distance,64179.069456492536,42590.99984723569
+1043,Pulau Morotai,hospital_general,expanded,100,no_verified_facility_on_island,,
+1043,Pulau Morotai,puskesmas,expanded,100,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,expanded,100,no_verified_facility_on_island,,
+114418,Pulau Morotai,puskesmas,expanded,100,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,expanded,100,no_verified_facility_on_island,,
+112023,Pulau Morotai,puskesmas,expanded,100,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,expanded,100,modeled_network_distance,8188.857279100582,4702.761523018699
+111998,Pulau Morotai,puskesmas,expanded,100,modeled_network_distance,1317.5844105973274,1063.5839014044673
+111968,Pulau Morotai,hospital_general,expanded,100,no_verified_facility_on_island,,
+111968,Pulau Morotai,puskesmas,expanded,100,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,expanded,100,destination_snap_unresolved,,54100.17058492354
+130926,Pulau Taliabu,puskesmas,expanded,100,destination_snap_unresolved,,46535.26962160402
+130940,Pulau Taliabu,hospital_general,expanded,100,no_verified_facility_on_island,,
+130940,Pulau Taliabu,puskesmas,expanded,100,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,18643.339493194508,9711.283054446312
+109101,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,6606.6006875554085,5281.316142257428
+110787,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,1647.5380942362065,1523.5223882224277
+110787,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,939.0842760917702,646.6926007338468
+110917,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,609.5084789569264,415.55310569593127
+110917,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,935.0856213281767,672.2718350618076
+110974,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,3253.224511202662,2786.6200058165346
+110974,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,676.575442301576,470.0636268931612
+110910,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,2921.286586296308,2200.3527749913483
+110910,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,3123.3201675689825,2589.1378647382635
+109605,Kota Ternate,hospital_general,expanded,100,destination_snap_unresolved,,3771.512941345068
+109605,Kota Ternate,puskesmas,expanded,100,destination_snap_unresolved,,1958.1615311519013
+111782,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,4892.553487016287,3454.7451521252765
+111782,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,2486.3463210040945,2012.7843130137937
+110796,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,1629.0836241658412,1354.9990118494813
+110796,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,1674.8241499937178,1159.3685272811756
+110746,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,583.6257356318877,368.27670471755386
+110746,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,961.012576407076,643.6949946307888
+110943,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,1339.0093401931215,1096.0754966454447
+110943,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,1549.361304204039,1128.1706488778516
+110768,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,655.9962008004467,367.12937643473686
+110768,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,1211.169798215133,885.8256513348468
+109615,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,626.3482692215607,430.261233433082
+109615,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,831.0493512515346,554.1036524059341
+22223,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,13894.51726920253,9206.403358058105
+22223,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,1857.7784635634594,1603.92191906376
+111019,Kota Ternate,hospital_general,expanded,100,destination_snap_unresolved,,9428.521795089751
+111019,Kota Ternate,puskesmas,expanded,100,destination_snap_unresolved,,3978.20032461504
+109599,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,5277.126595723258,3818.360634274148
+109599,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,3196.4425110009774,1931.2975469780242
+110632,Kota Ternate,hospital_general,expanded,100,destination_snap_unresolved,,3445.5459319308306
+110632,Kota Ternate,puskesmas,expanded,100,destination_snap_unresolved,,3463.926924890719
+110760,Kota Ternate,hospital_general,expanded,100,modeled_network_distance,670.6049098617002,341.31020187374287
+110760,Kota Ternate,puskesmas,expanded,100,modeled_network_distance,1129.1692076016752,828.1466317047402
+30644,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,8149.673204627736
+30644,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,9092.980653441566
+30653,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,2761.688723351064,2613.8804933769025
+30653,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,11360.58058174128,10091.31886932001
+45198,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,10560.977560126745
+45198,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,10665.234754557005
+45153,Kota Tidore Kepulauan,hospital_general,expanded,100,no_verified_facility_on_island,,
+45153,Kota Tidore Kepulauan,puskesmas,expanded,100,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,2921.844754277398,2689.2224077775045
+45146,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,11391.507403072519,10190.720861552853
+44804,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,6806.227274057633,5801.993798846941
+44804,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,2034.0070285092297,1856.3943600970501
+30662,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,12801.448358923368,9149.873103466236
+30662,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,4073.5191583806077,3738.380366240857
+45961,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,15422.712779164709,11699.593659184093
+45961,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,14400.07006473716,11489.977535963259
+30677,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,1411.2300997364273,866.523956426112
+30677,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,9315.915831955612,8071.201199090664
+45149,Kota Tidore Kepulauan,hospital_general,expanded,100,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,puskesmas,expanded,100,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,5938.250636573916
+133945,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,5478.160589366466
+133948,Kota Tidore Kepulauan,hospital_general,expanded,100,no_verified_facility_on_island,,
+133948,Kota Tidore Kepulauan,puskesmas,expanded,100,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,expanded,100,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,puskesmas,expanded,100,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,10659.349535275534
+30691,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,10795.594358744076
+135064,Kota Tidore Kepulauan,hospital_general,expanded,100,no_verified_facility_on_island,,
+135064,Kota Tidore Kepulauan,puskesmas,expanded,100,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,24016.104362770227
+30697,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,22990.305533919916
+30581,Kota Tidore Kepulauan,hospital_general,expanded,100,destination_snap_unresolved,,19073.58388826692
+30581,Kota Tidore Kepulauan,puskesmas,expanded,100,destination_snap_unresolved,,14625.163496238652
+30624,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,3236.634250532689,3017.1655710382965
+30624,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,11736.435233606462,10490.163856156047
+30630,Kota Tidore Kepulauan,hospital_general,expanded,100,modeled_network_distance,2545.995602287461,2361.0077236068237
+30630,Kota Tidore Kepulauan,puskesmas,expanded,100,modeled_network_distance,11202.457686929856,9826.048508366805
+129265,Halmahera Barat,hospital_general,expanded,250,modeled_network_distance,6847.671644029669,5130.735581473223
+129265,Halmahera Barat,puskesmas,expanded,250,modeled_network_distance,8122.561421997523,4530.7167070445985
+109364,Halmahera Barat,hospital_general,expanded,250,destination_snap_unresolved,,11993.448180635607
+109364,Halmahera Barat,puskesmas,expanded,250,destination_snap_unresolved,,3657.392042740871
+41784,Halmahera Barat,hospital_general,expanded,250,modeled_network_distance,7105.65973263039,5783.711540820748
+41784,Halmahera Barat,puskesmas,expanded,250,modeled_network_distance,3041.9934280860803,2621.923481361432
+12276,Halmahera Barat,hospital_general,expanded,250,modeled_network_distance,12584.01895734565,7787.456161560391
+12276,Halmahera Barat,puskesmas,expanded,250,modeled_network_distance,1360.8014521920625,980.5446608040992
+41788,Halmahera Barat,hospital_general,expanded,250,modeled_network_distance,6637.479599203293,5315.650378690243
+41788,Halmahera Barat,puskesmas,expanded,250,modeled_network_distance,7912.369377171148,4518.872252437215
+43127,Halmahera Barat,hospital_general,expanded,250,modeled_network_distance,6512.210536877008,5432.3414231482075
+43127,Halmahera Barat,puskesmas,expanded,250,modeled_network_distance,2448.5442323327,2205.739909649629
+119502,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,635.2578837987984
+119502,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,3936.6186633639654
+119511,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,3634.942099204898
+119511,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2618.9439092837047,2276.223359647778
+109331,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,5438.622336399269
+109331,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2378.1385495462187,2101.358486160456
+109839,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,21707.541948872586
+109839,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,15889.59065263351
+117393,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,14025.494833062592
+117393,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,12398.148720666179
+121087,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,60760.00985170625
+121087,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,55585.71184131489
+119045,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,2816.9817435997015
+119045,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,5191.759442124884
+121782,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,5952.036185891574
+121782,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2410.814769317344,2209.6162209902855
+119462,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,6018.275313315681
+119462,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2617.608866938026,2351.0960918808337
+122439,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,7650.914052584281
+122439,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,5418.764037874235
+119457,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,5826.573529291374
+119457,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2236.9699654977403,2104.4519090610147
+119460,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,5939.009488468554
+119460,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2450.7007211413083,2284.6744347763374
+93909,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,11340.552065262427
+93909,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,8126.135232877387
+108566,Halmahera Selatan,hospital_general,expanded,250,no_verified_facility_on_island,,
+108566,Halmahera Selatan,puskesmas,expanded,250,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,9853.244683867706
+117356,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,2880.744639296258,1897.2523615904872
+120284,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,6577.680576786261
+120284,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,3397.8314243187565,2550.0919544891267
+109843,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,13347.439281302062
+109843,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,10385.68165979344,6456.276874192444
+119469,Halmahera Selatan,hospital_general,expanded,250,no_verified_facility_on_island,,
+119469,Halmahera Selatan,puskesmas,expanded,250,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,expanded,250,no_verified_facility_on_island,,
+109334,Halmahera Selatan,puskesmas,expanded,250,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,3765.7746072793157
+121905,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1837.6305933765768,1546.3354041647624
+120435,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,3552.363631319506
+120435,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1822.6159857328764,1186.4687766318527
+119784,Halmahera Selatan,hospital_general,expanded,250,no_verified_facility_on_island,,
+119784,Halmahera Selatan,puskesmas,expanded,250,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,expanded,250,no_verified_facility_on_island,,
+120313,Halmahera Selatan,puskesmas,expanded,250,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,expanded,250,destination_snap_unresolved,,5201.355078372666
+119434,Halmahera Selatan,puskesmas,expanded,250,destination_snap_unresolved,,3767.7603292121653
+114337,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,3971.6420938341603
+114337,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1218.0608640353646,1001.1324506390797
+120442,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,4206.570941366057
+120442,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1885.2652167719266,1475.4268496036111
+109844,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,9138.420605880288
+109844,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1562.796357765367,1186.5012645347615
+121061,Halmahera Selatan,hospital_general,expanded,250,facility_snap_unresolved,,5395.354684284351
+121061,Halmahera Selatan,puskesmas,expanded,250,modeled_network_distance,1366.2936471611417,955.3772935177346
+44130,Halmahera Tengah,hospital_general,expanded,250,disconnected_verified_network,,3969.6041008762763
+44130,Halmahera Tengah,puskesmas,expanded,250,modeled_network_distance,128639.41744923683,3946.8408322885157
+44127,Halmahera Tengah,hospital_general,expanded,250,no_verified_facility_on_island,,
+44127,Halmahera Tengah,puskesmas,expanded,250,modeled_network_distance,18756.567703363886,13271.883326296536
+46891,Halmahera Tengah,hospital_general,expanded,250,no_verified_facility_on_island,,
+46891,Halmahera Tengah,puskesmas,expanded,250,destination_snap_unresolved,,20009.31656502906
+120469,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,45220.59022197829
+120469,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,16358.530424838667
+120500,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,35685.34012023814
+120500,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,12594.716091112708
+120509,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,60791.26357017202
+120509,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,17937.891074024745
+124465,Halmahera Timur,hospital_general,expanded,250,modeled_network_distance,55951.22006957824,39553.24892047709
+124465,Halmahera Timur,puskesmas,expanded,250,modeled_network_distance,14163.210928916986,12911.187927647534
+122751,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,16761.537125211675
+122751,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,7763.272464757958
+120475,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,81671.96623330188
+120475,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,54881.88944555767
+120551,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,35998.59545037071
+120551,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,12907.617382627104
+139758,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,42389.40302107692
+139758,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,15766.060218437102
+120972,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,11203.061900782168
+120972,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,12250.12148137616
+139128,Halmahera Timur,hospital_general,expanded,250,modeled_network_distance,42203.519314149096,27011.095166064206
+139128,Halmahera Timur,puskesmas,expanded,250,modeled_network_distance,415.51017348783864,371.0774514432513
+124467,Halmahera Timur,hospital_general,expanded,250,destination_snap_unresolved,,11162.639066670572
+124467,Halmahera Timur,puskesmas,expanded,250,destination_snap_unresolved,,12425.376813755382
+120970,Halmahera Timur,hospital_general,expanded,250,modeled_network_distance,1794.5076275127835,1273.1045760689792
+120970,Halmahera Timur,puskesmas,expanded,250,modeled_network_distance,4011.907222795462,2892.911756308142
+124102,Halmahera Timur,hospital_general,expanded,250,modeled_network_distance,56033.355309733946,38926.6770426568
+124102,Halmahera Timur,puskesmas,expanded,250,modeled_network_distance,14245.346169072696,12279.125214848465
+23476,Kepulauan Sula,hospital_general,expanded,250,modeled_network_distance,7482.388727174333,6572.802247224514
+23476,Kepulauan Sula,puskesmas,expanded,250,modeled_network_distance,4392.588150224187,3727.9792401187547
+43684,Kepulauan Sula,hospital_general,expanded,250,modeled_network_distance,10105.08336296087,9239.417477668489
+43684,Kepulauan Sula,puskesmas,expanded,250,modeled_network_distance,2692.3471192642573,2550.7500734266355
+114439,Pulau Morotai,hospital_general,expanded,250,modeled_network_distance,14274.250211633404,6185.513079997068
+114439,Pulau Morotai,puskesmas,expanded,250,modeled_network_distance,6717.294292721665,4773.189251194456
+114449,Pulau Morotai,hospital_general,expanded,250,modeled_network_distance,31401.275057583105,17621.667927769042
+114449,Pulau Morotai,puskesmas,expanded,250,modeled_network_distance,5056.89895668164,3995.6188345060295
+110913,Pulau Morotai,hospital_general,expanded,250,no_verified_facility_on_island,,
+110913,Pulau Morotai,puskesmas,expanded,250,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,expanded,250,destination_snap_unresolved,,25255.48696553258
+114426,Pulau Morotai,puskesmas,expanded,250,destination_snap_unresolved,,2518.781447331406
+111952,Pulau Morotai,hospital_general,expanded,250,modeled_network_distance,9782.821818974558,6829.365286082113
+111952,Pulau Morotai,puskesmas,expanded,250,modeled_network_distance,1997.609995494718,1513.7760279830006
+134773,Pulau Morotai,hospital_general,expanded,250,modeled_network_distance,114897.73373977144,63211.83604000515
+134773,Pulau Morotai,puskesmas,expanded,250,modeled_network_distance,64179.069456492536,42590.99984723569
+1043,Pulau Morotai,hospital_general,expanded,250,no_verified_facility_on_island,,
+1043,Pulau Morotai,puskesmas,expanded,250,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,expanded,250,no_verified_facility_on_island,,
+114418,Pulau Morotai,puskesmas,expanded,250,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,expanded,250,no_verified_facility_on_island,,
+112023,Pulau Morotai,puskesmas,expanded,250,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,expanded,250,modeled_network_distance,8188.857279100582,4702.761523018699
+111998,Pulau Morotai,puskesmas,expanded,250,modeled_network_distance,1317.5844105973274,1063.5839014044673
+111968,Pulau Morotai,hospital_general,expanded,250,no_verified_facility_on_island,,
+111968,Pulau Morotai,puskesmas,expanded,250,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,expanded,250,disconnected_verified_network,,54100.17058492354
+130926,Pulau Taliabu,puskesmas,expanded,250,disconnected_verified_network,,46535.26962160402
+130940,Pulau Taliabu,hospital_general,expanded,250,no_verified_facility_on_island,,
+130940,Pulau Taliabu,puskesmas,expanded,250,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,18643.339493194508,9711.283054446312
+109101,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,6606.6006875554085,5281.316142257428
+110787,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,1647.5380942362065,1523.5223882224277
+110787,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,939.0842760917702,646.6926007338468
+110917,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,609.5084789569264,415.55310569593127
+110917,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,935.0856213281767,672.2718350618076
+110974,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,3253.224511202662,2786.6200058165346
+110974,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,676.575442301576,470.0636268931612
+110910,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,2921.286586296308,2200.3527749913483
+110910,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,3123.3201675689825,2589.1378647382635
+109605,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,5248.718628315339,3771.512941345068
+109605,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,2835.2627586912736,1958.1615311519013
+111782,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,4892.553487016287,3454.7451521252765
+111782,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,2486.3463210040945,2012.7843130137937
+110796,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,1629.0836241658412,1354.9990118494813
+110796,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,1674.8241499937178,1159.3685272811756
+110746,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,583.6257356318877,368.27670471755386
+110746,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,961.012576407076,643.6949946307888
+110943,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,1339.0093401931215,1096.0754966454447
+110943,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,1549.361304204039,1128.1706488778516
+110768,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,655.9962008004467,367.12937643473686
+110768,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,1211.169798215133,885.8256513348468
+109615,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,626.3482692215607,430.261233433082
+109615,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,831.0493512515346,554.1036524059341
+22223,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,13894.51726920253,9206.403358058105
+22223,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,1857.7784635634594,1603.92191906376
+111019,Kota Ternate,hospital_general,expanded,250,destination_snap_unresolved,,9428.521795089751
+111019,Kota Ternate,puskesmas,expanded,250,destination_snap_unresolved,,3978.20032461504
+109599,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,5277.126595723258,3818.360634274148
+109599,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,3196.4425110009774,1931.2975469780242
+110632,Kota Ternate,hospital_general,expanded,250,destination_snap_unresolved,,3445.5459319308306
+110632,Kota Ternate,puskesmas,expanded,250,destination_snap_unresolved,,3463.926924890719
+110760,Kota Ternate,hospital_general,expanded,250,modeled_network_distance,670.6049098617002,341.31020187374287
+110760,Kota Ternate,puskesmas,expanded,250,modeled_network_distance,1129.1692076016752,828.1466317047402
+30644,Kota Tidore Kepulauan,hospital_general,expanded,250,destination_snap_unresolved,,8149.673204627736
+30644,Kota Tidore Kepulauan,puskesmas,expanded,250,destination_snap_unresolved,,9092.980653441566
+30653,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,2761.688723351064,2613.8804933769025
+30653,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,11360.58058174128,10091.31886932001
+45198,Kota Tidore Kepulauan,hospital_general,expanded,250,destination_snap_unresolved,,10560.977560126745
+45198,Kota Tidore Kepulauan,puskesmas,expanded,250,destination_snap_unresolved,,10665.234754557005
+45153,Kota Tidore Kepulauan,hospital_general,expanded,250,no_verified_facility_on_island,,
+45153,Kota Tidore Kepulauan,puskesmas,expanded,250,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,2921.844754277398,2689.2224077775045
+45146,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,11391.507403072519,10190.720861552853
+44804,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,6806.227274057633,5801.993798846941
+44804,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,2034.0070285092297,1856.3943600970501
+30662,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,12801.448358923368,9149.873103466236
+30662,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,4073.5191583806077,3738.380366240857
+45961,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,15422.712779164709,11699.593659184093
+45961,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,14400.07006473716,11489.977535963259
+30677,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,1411.2300997364273,866.523956426112
+30677,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,9315.915831955612,8071.201199090664
+45149,Kota Tidore Kepulauan,hospital_general,expanded,250,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,puskesmas,expanded,250,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,7609.916056427873,5938.250636573916
+133945,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,6563.114440573404,5478.160589366466
+133948,Kota Tidore Kepulauan,hospital_general,expanded,250,no_verified_facility_on_island,,
+133948,Kota Tidore Kepulauan,puskesmas,expanded,250,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,expanded,250,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,puskesmas,expanded,250,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,expanded,250,destination_snap_unresolved,,10659.349535275534
+30691,Kota Tidore Kepulauan,puskesmas,expanded,250,destination_snap_unresolved,,10795.594358744076
+135064,Kota Tidore Kepulauan,hospital_general,expanded,250,no_verified_facility_on_island,,
+135064,Kota Tidore Kepulauan,puskesmas,expanded,250,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,expanded,250,destination_snap_unresolved,,24016.104362770227
+30697,Kota Tidore Kepulauan,puskesmas,expanded,250,destination_snap_unresolved,,22990.305533919916
+30581,Kota Tidore Kepulauan,hospital_general,expanded,250,destination_snap_unresolved,,19073.58388826692
+30581,Kota Tidore Kepulauan,puskesmas,expanded,250,destination_snap_unresolved,,14625.163496238652
+30624,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,3236.634250532689,3017.1655710382965
+30624,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,11736.435233606462,10490.163856156047
+30630,Kota Tidore Kepulauan,hospital_general,expanded,250,modeled_network_distance,2545.995602287461,2361.0077236068237
+30630,Kota Tidore Kepulauan,puskesmas,expanded,250,modeled_network_distance,11202.457686929856,9826.048508366805
+129265,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,6847.671644029669,5130.735581473223
+129265,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,8122.561421997523,4530.7167070445985
+109364,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,15974.079976349094,11993.448180635607
+109364,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,8402.073091564696,3657.392042740871
+41784,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,7105.65973263039,5783.711540820748
+41784,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,3041.9934280860803,2621.923481361432
+12276,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,12584.01895734565,7787.456161560391
+12276,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,1360.8014521920625,980.5446608040992
+41788,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,6637.479599203293,5315.650378690243
+41788,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,7912.369377171148,4518.872252437215
+43127,Halmahera Barat,hospital_general,expanded,500,modeled_network_distance,6512.210536877008,5432.3414231482075
+43127,Halmahera Barat,puskesmas,expanded,500,modeled_network_distance,2448.5442323327,2205.739909649629
+119502,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,1891.2680637791245,635.2578837987984
+119502,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,5162.552257279481,3936.6186633639654
+119511,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,6830.067628767257,3634.942099204898
+119511,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2618.9439092837047,2276.223359647778
+109331,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,7796.565866946978,5438.622336399269
+109331,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2378.1385495462187,2101.358486160456
+109839,Halmahera Selatan,hospital_general,expanded,500,destination_snap_unresolved,,21707.541948872586
+109839,Halmahera Selatan,puskesmas,expanded,500,destination_snap_unresolved,,15889.59065263351
+117393,Halmahera Selatan,hospital_general,expanded,500,destination_snap_unresolved,,14025.494833062592
+117393,Halmahera Selatan,puskesmas,expanded,500,destination_snap_unresolved,,12398.148720666179
+121087,Halmahera Selatan,hospital_general,expanded,500,destination_snap_unresolved,,60760.00985170625
+121087,Halmahera Selatan,puskesmas,expanded,500,destination_snap_unresolved,,55585.71184131489
+119045,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,4553.893056782835,2816.9817435997015
+119045,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,7094.399996977294,5191.759442124884
+121782,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,7829.242086718103,5952.036185891574
+121782,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2410.814769317344,2209.6162209902855
+119462,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,8036.036184338786,6018.275313315681
+119462,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2617.608866938026,2351.0960918808337
+122439,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,11463.800699476149,7650.914052584281
+122439,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,6045.373382075396,5418.764037874235
+119457,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,7655.397282898499,5826.573529291374
+119457,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2236.9699654977403,2104.4519090610147
+119460,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,7869.128038542068,5939.009488468554
+119460,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2450.7007211413083,2284.6744347763374
+93909,Halmahera Selatan,hospital_general,expanded,500,destination_snap_unresolved,,11340.552065262427
+93909,Halmahera Selatan,puskesmas,expanded,500,destination_snap_unresolved,,8126.135232877387
+108566,Halmahera Selatan,hospital_general,expanded,500,no_verified_facility_on_island,,
+108566,Halmahera Selatan,puskesmas,expanded,500,no_verified_facility_on_island,,
+117356,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,12324.908951039148,9853.244683867706
+117356,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,2880.744639296258,1897.2523615904872
+120284,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,8816.25874171952,6577.680576786261
+120284,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,3397.8314243187565,2550.0919544891267
+109843,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,19829.84597153632,13347.439281302062
+109843,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,10385.68165979344,6456.276874192444
+119469,Halmahera Selatan,hospital_general,expanded,500,no_verified_facility_on_island,,
+119469,Halmahera Selatan,puskesmas,expanded,500,no_verified_facility_on_island,,
+109334,Halmahera Selatan,hospital_general,expanded,500,no_verified_facility_on_island,,
+109334,Halmahera Selatan,puskesmas,expanded,500,no_verified_facility_on_island,,
+121905,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,6091.1654507340045,3765.7746072793157
+121905,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1837.6305933765768,1546.3354041647624
+120435,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,5155.985661666158,3552.363631319506
+120435,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1822.6159857328764,1186.4687766318527
+119784,Halmahera Selatan,hospital_general,expanded,500,no_verified_facility_on_island,,
+119784,Halmahera Selatan,puskesmas,expanded,500,no_verified_facility_on_island,,
+120313,Halmahera Selatan,hospital_general,expanded,500,no_verified_facility_on_island,,
+120313,Halmahera Selatan,puskesmas,expanded,500,no_verified_facility_on_island,,
+119434,Halmahera Selatan,hospital_general,expanded,500,destination_snap_unresolved,,5201.355078372666
+119434,Halmahera Selatan,puskesmas,expanded,500,destination_snap_unresolved,,3767.7603292121653
+114337,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,5558.698927378911,3971.6420938341603
+114337,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1218.0608640353646,1001.1324506390797
+120442,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,6391.892156528376,4206.570941366057
+120442,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1885.2652167719266,1475.4268496036111
+109844,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,11006.96066950826,9138.420605880288
+109844,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1562.796357765367,1186.5012645347615
+121061,Halmahera Selatan,hospital_general,expanded,500,modeled_network_distance,6847.213551239381,5395.354684284351
+121061,Halmahera Selatan,puskesmas,expanded,500,modeled_network_distance,1366.2936471611417,955.3772935177346
+44130,Halmahera Tengah,hospital_general,expanded,500,disconnected_verified_network,,3969.6041008762763
+44130,Halmahera Tengah,puskesmas,expanded,500,modeled_network_distance,128639.41744923683,3946.8408322885157
+44127,Halmahera Tengah,hospital_general,expanded,500,no_verified_facility_on_island,,
+44127,Halmahera Tengah,puskesmas,expanded,500,modeled_network_distance,18756.567703363886,13271.883326296536
+46891,Halmahera Tengah,hospital_general,expanded,500,no_verified_facility_on_island,,
+46891,Halmahera Tengah,puskesmas,expanded,500,modeled_network_distance,25183.477097363884,20009.31656502906
+120469,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,45220.59022197829
+120469,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,16358.530424838667
+120500,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,35685.34012023814
+120500,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,12594.716091112708
+120509,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,60791.26357017202
+120509,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,17937.891074024745
+124465,Halmahera Timur,hospital_general,expanded,500,modeled_network_distance,55951.22006957824,39553.24892047709
+124465,Halmahera Timur,puskesmas,expanded,500,modeled_network_distance,14163.210928916986,12911.187927647534
+122751,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,16761.537125211675
+122751,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,7763.272464757958
+120475,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,81671.96623330188
+120475,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,54881.88944555767
+120551,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,35998.59545037071
+120551,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,12907.617382627104
+139758,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,42389.40302107692
+139758,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,15766.060218437102
+120972,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,11203.061900782168
+120972,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,12250.12148137616
+139128,Halmahera Timur,hospital_general,expanded,500,modeled_network_distance,42203.519314149096,27011.095166064206
+139128,Halmahera Timur,puskesmas,expanded,500,modeled_network_distance,415.51017348783864,371.0774514432513
+124467,Halmahera Timur,hospital_general,expanded,500,destination_snap_unresolved,,11162.639066670572
+124467,Halmahera Timur,puskesmas,expanded,500,destination_snap_unresolved,,12425.376813755382
+120970,Halmahera Timur,hospital_general,expanded,500,modeled_network_distance,1794.5076275127835,1273.1045760689792
+120970,Halmahera Timur,puskesmas,expanded,500,modeled_network_distance,4011.907222795462,2892.911756308142
+124102,Halmahera Timur,hospital_general,expanded,500,modeled_network_distance,56033.355309733946,38926.6770426568
+124102,Halmahera Timur,puskesmas,expanded,500,modeled_network_distance,14245.346169072696,12279.125214848465
+23476,Kepulauan Sula,hospital_general,expanded,500,modeled_network_distance,7482.388727174333,6572.802247224514
+23476,Kepulauan Sula,puskesmas,expanded,500,modeled_network_distance,4392.588150224187,3727.9792401187547
+43684,Kepulauan Sula,hospital_general,expanded,500,modeled_network_distance,10105.08336296087,9239.417477668489
+43684,Kepulauan Sula,puskesmas,expanded,500,modeled_network_distance,2692.3471192642573,2550.7500734266355
+114439,Pulau Morotai,hospital_general,expanded,500,modeled_network_distance,14274.250211633404,6185.513079997068
+114439,Pulau Morotai,puskesmas,expanded,500,modeled_network_distance,6717.294292721665,4773.189251194456
+114449,Pulau Morotai,hospital_general,expanded,500,modeled_network_distance,31401.275057583105,17621.667927769042
+114449,Pulau Morotai,puskesmas,expanded,500,modeled_network_distance,5056.89895668164,3995.6188345060295
+110913,Pulau Morotai,hospital_general,expanded,500,no_verified_facility_on_island,,
+110913,Pulau Morotai,puskesmas,expanded,500,no_verified_facility_on_island,,
+114426,Pulau Morotai,hospital_general,expanded,500,destination_snap_unresolved,,25255.48696553258
+114426,Pulau Morotai,puskesmas,expanded,500,destination_snap_unresolved,,2518.781447331406
+111952,Pulau Morotai,hospital_general,expanded,500,modeled_network_distance,9782.821818974558,6829.365286082113
+111952,Pulau Morotai,puskesmas,expanded,500,modeled_network_distance,1997.609995494718,1513.7760279830006
+134773,Pulau Morotai,hospital_general,expanded,500,modeled_network_distance,114897.73373977144,63211.83604000515
+134773,Pulau Morotai,puskesmas,expanded,500,modeled_network_distance,64179.069456492536,42590.99984723569
+1043,Pulau Morotai,hospital_general,expanded,500,no_verified_facility_on_island,,
+1043,Pulau Morotai,puskesmas,expanded,500,no_verified_facility_on_island,,
+114418,Pulau Morotai,hospital_general,expanded,500,no_verified_facility_on_island,,
+114418,Pulau Morotai,puskesmas,expanded,500,no_verified_facility_on_island,,
+112023,Pulau Morotai,hospital_general,expanded,500,no_verified_facility_on_island,,
+112023,Pulau Morotai,puskesmas,expanded,500,no_verified_facility_on_island,,
+111998,Pulau Morotai,hospital_general,expanded,500,modeled_network_distance,8188.857279100582,4702.761523018699
+111998,Pulau Morotai,puskesmas,expanded,500,modeled_network_distance,1317.5844105973274,1063.5839014044673
+111968,Pulau Morotai,hospital_general,expanded,500,no_verified_facility_on_island,,
+111968,Pulau Morotai,puskesmas,expanded,500,no_verified_facility_on_island,,
+130926,Pulau Taliabu,hospital_general,expanded,500,disconnected_verified_network,,54100.17058492354
+130926,Pulau Taliabu,puskesmas,expanded,500,disconnected_verified_network,,46535.26962160402
+130940,Pulau Taliabu,hospital_general,expanded,500,no_verified_facility_on_island,,
+130940,Pulau Taliabu,puskesmas,expanded,500,no_verified_facility_on_island,,
+109101,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,18643.339493194508,9711.283054446312
+109101,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,6606.6006875554085,5281.316142257428
+110787,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,1647.5380942362065,1523.5223882224277
+110787,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,939.0842760917702,646.6926007338468
+110917,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,609.5084789569264,415.55310569593127
+110917,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,935.0856213281767,672.2718350618076
+110974,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,3253.224511202662,2786.6200058165346
+110974,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,676.575442301576,470.0636268931612
+110910,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,2921.286586296308,2200.3527749913483
+110910,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,3123.3201675689825,2589.1378647382635
+109605,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,5248.718628315339,3771.512941345068
+109605,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,2835.2627586912736,1958.1615311519013
+111782,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,4892.553487016287,3454.7451521252765
+111782,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,2486.3463210040945,2012.7843130137937
+110796,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,1629.0836241658412,1354.9990118494813
+110796,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,1674.8241499937178,1159.3685272811756
+110746,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,583.6257356318877,368.27670471755386
+110746,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,961.012576407076,643.6949946307888
+110943,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,1339.0093401931215,1096.0754966454447
+110943,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,1549.361304204039,1128.1706488778516
+110768,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,655.9962008004467,367.12937643473686
+110768,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,1211.169798215133,885.8256513348468
+109615,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,626.3482692215607,430.261233433082
+109615,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,831.0493512515346,554.1036524059341
+22223,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,13894.51726920253,9206.403358058105
+22223,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,1857.7784635634594,1603.92191906376
+111019,Kota Ternate,hospital_general,expanded,500,destination_snap_unresolved,,9428.521795089751
+111019,Kota Ternate,puskesmas,expanded,500,destination_snap_unresolved,,3978.20032461504
+109599,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,5277.126595723258,3818.360634274148
+109599,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,3196.4425110009774,1931.2975469780242
+110632,Kota Ternate,hospital_general,expanded,500,destination_snap_unresolved,,3445.5459319308306
+110632,Kota Ternate,puskesmas,expanded,500,destination_snap_unresolved,,3463.926924890719
+110760,Kota Ternate,hospital_general,expanded,500,modeled_network_distance,670.6049098617002,341.31020187374287
+110760,Kota Ternate,puskesmas,expanded,500,modeled_network_distance,1129.1692076016752,828.1466317047402
+30644,Kota Tidore Kepulauan,hospital_general,expanded,500,destination_snap_unresolved,,8149.673204627736
+30644,Kota Tidore Kepulauan,puskesmas,expanded,500,destination_snap_unresolved,,9092.980653441566
+30653,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,2761.688723351064,2613.8804933769025
+30653,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,11360.58058174128,10091.31886932001
+45198,Kota Tidore Kepulauan,hospital_general,expanded,500,destination_snap_unresolved,,10560.977560126745
+45198,Kota Tidore Kepulauan,puskesmas,expanded,500,destination_snap_unresolved,,10665.234754557005
+45153,Kota Tidore Kepulauan,hospital_general,expanded,500,no_verified_facility_on_island,,
+45153,Kota Tidore Kepulauan,puskesmas,expanded,500,no_verified_facility_on_island,,
+45146,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,2921.844754277398,2689.2224077775045
+45146,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,11391.507403072519,10190.720861552853
+44804,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,6806.227274057633,5801.993798846941
+44804,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,2034.0070285092297,1856.3943600970501
+30662,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,12801.448358923368,9149.873103466236
+30662,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,4073.5191583806077,3738.380366240857
+45961,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,15422.712779164709,11699.593659184093
+45961,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,14400.07006473716,11489.977535963259
+30677,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,1411.2300997364273,866.523956426112
+30677,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,9315.915831955612,8071.201199090664
+45149,Kota Tidore Kepulauan,hospital_general,expanded,500,no_verified_facility_on_island,,
+45149,Kota Tidore Kepulauan,puskesmas,expanded,500,no_verified_facility_on_island,,
+133945,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,7609.916056427873,5938.250636573916
+133945,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,6563.114440573404,5478.160589366466
+133948,Kota Tidore Kepulauan,hospital_general,expanded,500,no_verified_facility_on_island,,
+133948,Kota Tidore Kepulauan,puskesmas,expanded,500,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,hospital_general,expanded,500,no_verified_facility_on_island,,
+30682,Kota Tidore Kepulauan,puskesmas,expanded,500,no_verified_facility_on_island,,
+30691,Kota Tidore Kepulauan,hospital_general,expanded,500,destination_snap_unresolved,,10659.349535275534
+30691,Kota Tidore Kepulauan,puskesmas,expanded,500,destination_snap_unresolved,,10795.594358744076
+135064,Kota Tidore Kepulauan,hospital_general,expanded,500,no_verified_facility_on_island,,
+135064,Kota Tidore Kepulauan,puskesmas,expanded,500,no_verified_facility_on_island,,
+30697,Kota Tidore Kepulauan,hospital_general,expanded,500,destination_snap_unresolved,,24016.104362770227
+30697,Kota Tidore Kepulauan,puskesmas,expanded,500,destination_snap_unresolved,,22990.305533919916
+30581,Kota Tidore Kepulauan,hospital_general,expanded,500,destination_snap_unresolved,,19073.58388826692
+30581,Kota Tidore Kepulauan,puskesmas,expanded,500,destination_snap_unresolved,,14625.163496238652
+30624,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,3236.634250532689,3017.1655710382965
+30624,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,11736.435233606462,10490.163856156047
+30630,Kota Tidore Kepulauan,hospital_general,expanded,500,modeled_network_distance,2545.995602287461,2361.0077236068237
+30630,Kota Tidore Kepulauan,puskesmas,expanded,500,modeled_network_distance,11202.457686929856,9826.048508366805
