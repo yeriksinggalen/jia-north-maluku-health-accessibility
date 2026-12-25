@@ -1,0 +1,16 @@
+{
+  "source_url": "https://dispar.halmaherautarakab.go.id/berita/view/daftar-potensi-odtw-halut.",
+  "http_status": 404,
+  "page_title": "Berita - Daftar Potensi ODTW Halut. | Dinas Pariwisata",
+  "published_date": "2022-10-07",
+  "record_count": 73,
+  "category_counts": {
+    "Island": 23,
+    "Beach": 20,
+    "Lake": 5,
+    "Heritage": 13,
+    "Waterfall": 10,
+    "Nature/tracking": 2
+  },
+  "note": "The linked official category page returns HTTP 200, and this article URL returns HTTP 404 while rendering the full article body and date; source names transcribed only. No coordinates in list. No assertion of current operation."
+}

@@ -1,0 +1,11 @@
+{
+  "official_list_count": 73,
+  "coordinate_status": {
+    "unresolved_exact_location": 62,
+    "context_only_not_route_origin": 8,
+    "matched_route_screen_candidate": 3
+  },
+  "route_status_by_class": "{('hospital_general', 'destination_snap_unresolved'): 1, ('hospital_general', 'modeled_network_distance'): 2, ('puskesmas', 'destination_snap_unresolved'): 1, ('puskesmas', 'modeled_network_distance'): 2}",
+  "modeled_paths": 4,
+  "note": "Separate exploratory supplement. Not pooled with 101 SISParnas origins; no current operation/clinical readiness claims."
+}

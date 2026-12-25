@@ -15,3 +15,5 @@ This public companion provides study-location facts, author-derived point-level 
 [Interactive routes and 22 original QGIS layouts](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes). Route shapes and 202 origin-service status records are downloadable; OSM-derived road paths are ODbL 1.0. See [route source and license notes](data/Route%20Source%20and%20License.md).
 
 Halmahera Utara: archived SISParnas 2026 returned no destination records; both facility maps are marked not assessed, showing two hospitals and eight matched Puskesmas as context only.
+
+[Separate Halmahera Utara local-government supplement](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#halut-supplement): 73 listed records, 3 on-land matched road-screen candidates, 8 context-only locations, 62 unresolved positions and four finite service routes. Not pooled with SISParnas 2026.
