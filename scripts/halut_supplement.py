@@ -4,7 +4,7 @@ or exact Overture beach feature with recorded confidence >= .65. No settlement c
 or water/island centroids are used as visitor road origins. All 73 records retained.
 """
 from health_accessibility import *
-import csv
+import csv,os
 P=Path(__file__).resolve().parent.parent;D=P/'Data/Turunan/Halmahera Utara Supplement'
 src=P/'Data/Turunan/Destinasi dan Jaringan/Maluku_Utara_Destinasi_Jaringan.gpkg';H=P/'Data/Turunan/Fasilitas Kesehatan'
 district=gpd.read_file(src,layer='districts_BIG');poly=district[district.district=='Halmahera Utara'].geometry.iloc[0]
@@ -16,7 +16,7 @@ selected={
 'HU030':(128.01024281,1.73602546,'Overture Places 2026-12-16.0 / Meta','https://docs.overturemaps.org/guides/places/','Tanjung Pilawang','Overture ID e468bf0c-bb3b-4a40-af0c-890a5f1bd33d; exact headland name; beach class; confidence 0.698; second lower-confidence Pantai Pilawang pin not used.'),
 }
 # Other mapped named geographic features are context only; not known access points.
-mall=Path('/Volumes/Data/DATA GIS/02 Geoplanning - Maluku Utara/Data Sumber/Vektor/maluku.gpkg')
+mall=Path(os.environ['JIA_OSM_GPKG'])
 ctx={}
 for l,lookup in [('gis_osm_places_a_free',{'HU003':'Pulau Tagalaya','HU004':'Pulau Kakara Lamo','HU015':'Pulau Bobale','HU022':'Pulau Tuakara','HU023':'Pulau Doi'}),('gis_osm_water_a_free',{'HU046':'Danau Galela'})]:
  d=gpd.read_file(mall,layer=l,bbox=poly.bounds)

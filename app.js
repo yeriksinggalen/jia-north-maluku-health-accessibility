@@ -48,11 +48,15 @@ function paintPoints(fit=false){
  const selectedPoints=publicStudyPoints.filter(p=>!selected||p.district===selected);
  for(let p of selectedPoints){
   let r=results.get(p.id),isDest=p.kind==="Tourism destination",modeled=isDest&&r?.status==="modeled_network_distance",color=isDest?(modeled?"#0b726b":"#b88a32"):p.kind==="General hospital"?"#9b4a59":"#5679a6";
-  let marker=L.circleMarker([p.latitude,p.longitude],{radius:isDest?5:6,color:"#fff",weight:1,fillColor:color,fillOpacity:.88});let popup=document.createElement("div");popup.append(txt("strong",p.name),txt("p",p.kind+" · "+p.district),txt("p","Coordinates: "+p.latitude.toFixed(6)+", "+p.longitude.toFixed(6)),txt("p","Verification: "+p.quality),sourceLink(p));if(isDest&&r){popup.append(txt("p","Model state: "+r.status.replaceAll("_"," ")));if(r.network_m)popup.append(txt("p","Conditional modeled distance: "+(+r.network_m/1000).toFixed(2)+" km"))}marker.bindPopup(popup);marker.addTo(pointLayer);coords.push([p.latitude,p.longitude]);
+  let marker=L.circleMarker([p.latitude,p.longitude],{radius:isDest?5:6,color:"#fff",weight:1,fillColor:color,fillOpacity:.88});let popup=document.createElement("div");popup.append(txt("strong",(destinationMapIDs[p.id]?destinationMapIDs[p.id]+" · ":"")+p.name),txt("p",p.kind+" · "+p.district),txt("p","Coordinates: "+p.latitude.toFixed(6)+", "+p.longitude.toFixed(6)),txt("p","Verification: "+p.quality),sourceLink(p));if(isDest&&r){popup.append(txt("p","Model state: "+r.status.replaceAll("_"," ")));if(r.network_m)popup.append(txt("p","Conditional modeled distance: "+(+r.network_m/1000).toFixed(2)+" km"))}marker.bindPopup(popup);marker.addTo(pointLayer);coords.push([p.latitude,p.longitude]);
  }
- el("point-table").replaceChildren(...selectedPoints.map(p=>{let tr=document.createElement("tr");for(let v of [p.name,p.kind,p.district,p.latitude.toFixed(6),p.longitude.toFixed(6)])tr.append(txt("td",v));let t=document.createElement("td");t.append(sourceLink(p));tr.append(t);return tr}));
+ el("point-table").replaceChildren(...selectedPoints.map(p=>{let tr=document.createElement("tr");for(let v of [destinationMapIDs[p.id]||"—",p.name,p.kind,p.district,p.latitude.toFixed(6),p.longitude.toFixed(6)])tr.append(txt("td",v));let t=document.createElement("td");t.append(sourceLink(p));tr.append(t);return tr}));
  if(fit&&coords.length)pointMap.fitBounds(coords,{padding:[30,30],maxZoom:12,animate:false});
 }
 ["type","snap","district","map-metric"].forEach(id=>el(id).addEventListener("change",()=>{paintDistrictMap();if(id!=="map-metric")paintPoints(id==="district")}));
 el("reset").addEventListener("click",()=>{el("map-metric").value="modeled";paintDistrictMap();paintPoints(true)});
 paintDistrictMap();paintPoints(true);
+
+/* Numbered map register remains complete and searchable without an external service. */
+const destinationIndexSearch=el("destination-index-search"),destinationIndexRows=[...document.querySelectorAll("#destination-index-rows tr")];
+destinationIndexSearch.addEventListener("input",()=>{const q=destinationIndexSearch.value.trim().toLowerCase();let n=0;for(const row of destinationIndexRows){const show=row.textContent.toLowerCase().includes(q);row.hidden=!show;if(show)n++;}el("destination-index-count").textContent=n+" of "+destinationIndexRows.length+" validated records";});

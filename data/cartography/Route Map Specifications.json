@@ -1,0 +1,156 @@
+[
+  {
+    "file": "North Maluku - Nearest General Hospital.png",
+    "district": "North Maluku",
+    "facility_class": "hospital_general",
+    "origin_count": 101,
+    "modeled_count": 40
+  },
+  {
+    "file": "Halmahera Barat - Nearest General Hospital.png",
+    "district": "Halmahera Barat",
+    "facility_class": "hospital_general",
+    "origin_count": 6,
+    "modeled_count": 5
+  },
+  {
+    "file": "Halmahera Selatan - Nearest General Hospital.png",
+    "district": "Halmahera Selatan",
+    "facility_class": "hospital_general",
+    "origin_count": 28,
+    "modeled_count": 0
+  },
+  {
+    "file": "Halmahera Tengah - Nearest General Hospital.png",
+    "district": "Halmahera Tengah",
+    "facility_class": "hospital_general",
+    "origin_count": 3,
+    "modeled_count": 0
+  },
+  {
+    "file": "Halmahera Timur - Nearest General Hospital.png",
+    "district": "Halmahera Timur",
+    "facility_class": "hospital_general",
+    "origin_count": 13,
+    "modeled_count": 4
+  },
+  {
+    "file": "Halmahera Utara - Nearest General Hospital.png",
+    "district": "Halmahera Utara",
+    "facility_class": "hospital_general",
+    "origin_count": 0,
+    "modeled_count": 0
+  },
+  {
+    "file": "Kepulauan Sula - Nearest General Hospital.png",
+    "district": "Kepulauan Sula",
+    "facility_class": "hospital_general",
+    "origin_count": 2,
+    "modeled_count": 2
+  },
+  {
+    "file": "Kota Ternate - Nearest General Hospital.png",
+    "district": "Kota Ternate",
+    "facility_class": "hospital_general",
+    "origin_count": 17,
+    "modeled_count": 15
+  },
+  {
+    "file": "Kota Tidore Kepulauan - Nearest General Hospital.png",
+    "district": "Kota Tidore Kepulauan",
+    "facility_class": "hospital_general",
+    "origin_count": 19,
+    "modeled_count": 9
+  },
+  {
+    "file": "Pulau Morotai - Nearest General Hospital.png",
+    "district": "Pulau Morotai",
+    "facility_class": "hospital_general",
+    "origin_count": 11,
+    "modeled_count": 5
+  },
+  {
+    "file": "Pulau Taliabu - Nearest General Hospital.png",
+    "district": "Pulau Taliabu",
+    "facility_class": "hospital_general",
+    "origin_count": 2,
+    "modeled_count": 0
+  },
+  {
+    "file": "North Maluku - Nearest Puskesmas.png",
+    "district": "North Maluku",
+    "facility_class": "puskesmas",
+    "origin_count": 101,
+    "modeled_count": 57
+  },
+  {
+    "file": "Halmahera Barat - Nearest Puskesmas.png",
+    "district": "Halmahera Barat",
+    "facility_class": "puskesmas",
+    "origin_count": 6,
+    "modeled_count": 5
+  },
+  {
+    "file": "Halmahera Selatan - Nearest Puskesmas.png",
+    "district": "Halmahera Selatan",
+    "facility_class": "puskesmas",
+    "origin_count": 28,
+    "modeled_count": 15
+  },
+  {
+    "file": "Halmahera Tengah - Nearest Puskesmas.png",
+    "district": "Halmahera Tengah",
+    "facility_class": "puskesmas",
+    "origin_count": 3,
+    "modeled_count": 2
+  },
+  {
+    "file": "Halmahera Timur - Nearest Puskesmas.png",
+    "district": "Halmahera Timur",
+    "facility_class": "puskesmas",
+    "origin_count": 13,
+    "modeled_count": 4
+  },
+  {
+    "file": "Halmahera Utara - Nearest Puskesmas.png",
+    "district": "Halmahera Utara",
+    "facility_class": "puskesmas",
+    "origin_count": 0,
+    "modeled_count": 0
+  },
+  {
+    "file": "Kepulauan Sula - Nearest Puskesmas.png",
+    "district": "Kepulauan Sula",
+    "facility_class": "puskesmas",
+    "origin_count": 2,
+    "modeled_count": 2
+  },
+  {
+    "file": "Kota Ternate - Nearest Puskesmas.png",
+    "district": "Kota Ternate",
+    "facility_class": "puskesmas",
+    "origin_count": 17,
+    "modeled_count": 15
+  },
+  {
+    "file": "Kota Tidore Kepulauan - Nearest Puskesmas.png",
+    "district": "Kota Tidore Kepulauan",
+    "facility_class": "puskesmas",
+    "origin_count": 19,
+    "modeled_count": 9
+  },
+  {
+    "file": "Pulau Morotai - Nearest Puskesmas.png",
+    "district": "Pulau Morotai",
+    "facility_class": "puskesmas",
+    "origin_count": 11,
+    "modeled_count": 5
+  },
+  {
+    "file": "Pulau Taliabu - Nearest Puskesmas.png",
+    "district": "Pulau Taliabu",
+    "facility_class": "puskesmas",
+    "origin_count": 2,
+    "modeled_count": 0
+  }
+]

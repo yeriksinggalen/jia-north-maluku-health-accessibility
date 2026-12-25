@@ -15,7 +15,7 @@
  const selected=()=>[...origins.features].filter(f=>f.properties.facility_class===$('route-kind').value && (!$('route-district').value||f.properties.district===$('route-district').value));
  const details=(p)=>{
   const box=document.createElement('div');const origin=sourceById.get(p.destination_id),fac=sourceById.get(p.facility_id);
-  box.append(safe('strong',p.destination_name),safe('p',p.district),safe('p',statusLabel[p.status]||p.status),safe('p','Nearest modeled facility: '+(p.facility_name||'Unresolved')),safe('p','Total modeled distance: '+fmt(p.distance_km)));
+  box.append(safe('strong',(destinationMapIDs[p.destination_id]?destinationMapIDs[p.destination_id]+' · ':'')+p.destination_name),safe('p',p.district),safe('p',statusLabel[p.status]||p.status),safe('p','Nearest modeled facility: '+(p.facility_name||'Unresolved')),safe('p','Total modeled distance: '+fmt(p.distance_km)));
   if(origin)box.append(safe('p','Origin: '+origin.latitude.toFixed(6)+', '+origin.longitude.toFixed(6)));
   if(fac)box.append(safe('p','Facility: '+fac.latitude.toFixed(6)+', '+fac.longitude.toFixed(6)));
   box.append(safe('small','Expanded inventory · 250 m attachment · same-land-part road screen; not current navigation'));
@@ -24,7 +24,7 @@
  function setDetail(p){$('route-detail').replaceChildren(details(p))}
  function populate(){
   const sel=$('route-origin'),old=sel.value;sel.replaceChildren(new Option('All destinations',''));
-  for(const f of selected().sort((a,b)=>a.properties.destination_name.localeCompare(b.properties.destination_name)))sel.add(new Option(f.properties.destination_name,f.properties.destination_id));
+  for(const f of selected().sort((a,b)=>a.properties.destination_name.localeCompare(b.properties.destination_name)))sel.add(new Option((destinationMapIDs[f.properties.destination_id]?destinationMapIDs[f.properties.destination_id]+' · ':'')+f.properties.destination_name,f.properties.destination_id));
   if([...sel.options].some(o=>o.value===old))sel.value=old;
  }
  function update(){
@@ -42,7 +42,7 @@
   if(id&&filtered[0])setDetail(filtered[0].properties);
   if(isNotAssessed)$('route-detail').replaceChildren(safe('p','The archived 2026 district query returned no SISParnas destination records. '+facIds.size+' verified facility locations are shown for context only; no route distance can be calculated. This is not evidence that tourism destinations or services are absent.'));
   const table=$('route-rows');table.replaceChildren();if(isNotAssessed){const tr=document.createElement('tr'),td=safe('td','No recorded origins in archived SISParnas inventory; not assessed.');td.colSpan=4;tr.append(td);table.append(tr)}
-  for(const f of filtered){const p=f.properties,tr=document.createElement('tr'),td=document.createElement('td'),b=safe('button',p.destination_name);b.type='button';b.className='route-pick';b.addEventListener('click',()=>{$('route-origin').value=p.destination_id;update()});td.append(b);tr.append(td,safe('td',p.facility_name||'—'),safe('td',fmt(p.distance_km)),safe('td',statusLabel[p.status]||p.status));table.append(tr)}
+  for(const f of filtered){const p=f.properties,tr=document.createElement('tr'),td=document.createElement('td'),b=safe('button',(destinationMapIDs[p.destination_id]?destinationMapIDs[p.destination_id]+' · ':'')+p.destination_name);b.type='button';b.className='route-pick';b.addEventListener('click',()=>{$('route-origin').value=p.destination_id;update()});td.append(b);tr.append(td,safe('td',p.facility_name||'—'),safe('td',fmt(p.distance_km)),safe('td',statusLabel[p.status]||p.status));table.append(tr)}
   if(group.getBounds().isValid())map.fitBounds(group.getBounds(),{padding:[20,20],maxZoom:13});
   $('route-map').dataset.routeCount=String(rp.length);$('route-map').dataset.originCount=String(filtered.length);
  }

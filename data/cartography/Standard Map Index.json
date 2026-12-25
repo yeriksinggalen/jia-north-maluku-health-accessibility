@@ -1,0 +1,250 @@
+[
+  {
+    "folder": "Manuscript",
+    "filename": "01 Study Area and Verified Inventory.png",
+    "title": "North Maluku: Study Area and Verified Inventory",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes/SIRS, OSM and Overture (2026); analytical land mask: archived BIG.",
+    "grid_step": 2
+  },
+  {
+    "folder": "Manuscript",
+    "filename": "02 Modeled Hospital Accessibility Status.png",
+    "title": "North Maluku: General Hospital Accessibility Screening",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes/SIRS, OSM and Overture (2026); analytical land mask: archived BIG.",
+    "grid_step": 2
+  },
+  {
+    "folder": "Manuscript",
+    "filename": "03 Modeled Puskesmas Accessibility Status.png",
+    "title": "North Maluku: Puskesmas Accessibility Screening",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes/SIRS, OSM and Overture (2026); analytical land mask: archived BIG.",
+    "grid_step": 2
+  },
+  {
+    "folder": "Public District",
+    "filename": "01 Validated Tourism Origins.png",
+    "title": "North Maluku: Validated Tourism Destination Origins",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes (2026); OpenStreetMap contributors (archived December 2026).",
+    "grid_step": 2
+  },
+  {
+    "folder": "Public District",
+    "filename": "02 General Hospital Screening.png",
+    "title": "North Maluku: Modeled General-Hospital Origins",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes (2026); OpenStreetMap contributors (archived December 2026).",
+    "grid_step": 2
+  },
+  {
+    "folder": "Public District",
+    "filename": "03 Puskesmas Screening.png",
+    "title": "North Maluku: Modeled Puskesmas Origins",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes (2026); OpenStreetMap contributors (archived December 2026).",
+    "grid_step": 2
+  },
+  {
+    "folder": "Routes",
+    "filename": "North Maluku - Nearest General Hospital.png",
+    "title": "North Maluku: Nearest General Hospital",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 2
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Barat - Nearest General Hospital.png",
+    "title": "Halmahera Barat: Nearest General Hospital",
+    "scale": 120450.38929003448,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.05
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Selatan - Nearest General Hospital.png",
+    "title": "Halmahera Selatan: Nearest General Hospital",
+    "scale": 1823301.9907322517,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 1
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Tengah - Nearest General Hospital.png",
+    "title": "Halmahera Tengah: Nearest General Hospital",
+    "scale": 1177852.179876474,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Timur - Nearest General Hospital.png",
+    "title": "Halmahera Timur: Nearest General Hospital",
+    "scale": 825050.0146790479,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.25
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Utara - Nearest General Hospital.png",
+    "title": "Halmahera Utara: Nearest General Hospital",
+    "scale": 1272366.7302516135,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kepulauan Sula - Nearest General Hospital.png",
+    "title": "Kepulauan Sula: Nearest General Hospital",
+    "scale": 109855.37104258958,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.03333333333333333
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kota Ternate - Nearest General Hospital.png",
+    "title": "Kota Ternate: Nearest General Hospital",
+    "scale": 96096.13425330054,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.03333333333333333
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kota Tidore Kepulauan - Nearest General Hospital.png",
+    "title": "Kota Tidore Kepulauan: Nearest General Hospital",
+    "scale": 508359.2153109271,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Routes",
+    "filename": "Pulau Morotai - Nearest General Hospital.png",
+    "title": "Pulau Morotai: Nearest General Hospital",
+    "scale": 511881.9111931629,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Routes",
+    "filename": "Pulau Taliabu - Nearest General Hospital.png",
+    "title": "Pulau Taliabu: Nearest General Hospital",
+    "scale": 332009.5672016498,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Routes",
+    "filename": "North Maluku - Nearest Puskesmas.png",
+    "title": "North Maluku: Nearest Puskesmas",
+    "scale": 4254592.951334455,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 2
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Barat - Nearest Puskesmas.png",
+    "title": "Halmahera Barat: Nearest Puskesmas",
+    "scale": 120450.38929003448,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.05
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Selatan - Nearest Puskesmas.png",
+    "title": "Halmahera Selatan: Nearest Puskesmas",
+    "scale": 1823301.9907322517,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 1
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Tengah - Nearest Puskesmas.png",
+    "title": "Halmahera Tengah: Nearest Puskesmas",
+    "scale": 1238953.5413284397,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Timur - Nearest Puskesmas.png",
+    "title": "Halmahera Timur: Nearest Puskesmas",
+    "scale": 825050.0146790479,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.25
+  },
+  {
+    "folder": "Routes",
+    "filename": "Halmahera Utara - Nearest Puskesmas.png",
+    "title": "Halmahera Utara: Nearest Puskesmas",
+    "scale": 1272366.7302516135,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kepulauan Sula - Nearest Puskesmas.png",
+    "title": "Kepulauan Sula: Nearest Puskesmas",
+    "scale": 109731.73039523407,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.03333333333333333
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kota Ternate - Nearest Puskesmas.png",
+    "title": "Kota Ternate: Nearest Puskesmas",
+    "scale": 94948.44652597806,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.03333333333333333
+  },
+  {
+    "folder": "Routes",
+    "filename": "Kota Tidore Kepulauan - Nearest Puskesmas.png",
+    "title": "Kota Tidore Kepulauan: Nearest Puskesmas",
+    "scale": 508359.2153109271,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Routes",
+    "filename": "Pulau Morotai - Nearest Puskesmas.png",
+    "title": "Pulau Morotai: Nearest Puskesmas",
+    "scale": 511881.9111931629,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Routes",
+    "filename": "Pulau Taliabu - Nearest Puskesmas.png",
+    "title": "Pulau Taliabu: Nearest Puskesmas",
+    "scale": 332009.5672016498,
+    "data_source": "SISParnas and Kemenkes (2026); road paths derived from OSM (ODbL 1.0), not navigation.",
+    "grid_step": 0.16666666666666666
+  },
+  {
+    "folder": "Halut Supplement",
+    "filename": "Halmahera Utara - Local Tourism Inventory.png",
+    "title": "Halmahera Utara: Local Tourism Inventory",
+    "scale": 1272366.7302516135,
+    "data_source": "Dispar Halmahera Utara (2022); OSM; Overture Places/Meta (Dec 2026); Kemenkes (2026).",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Halut Supplement",
+    "filename": "Halmahera Utara - Supplement Hospital Routes.png",
+    "title": "Halmahera Utara: Supplementary General-Hospital Routes",
+    "scale": 1272366.7302516135,
+    "data_source": "Dispar Halmahera Utara (2022); OSM; Overture Places/Meta (Dec 2026); Kemenkes (2026).",
+    "grid_step": 0.5
+  },
+  {
+    "folder": "Halut Supplement",
+    "filename": "Halmahera Utara - Supplement Puskesmas Routes.png",
+    "title": "Halmahera Utara: Supplementary Puskesmas Routes",
+    "scale": 1272366.7302516135,
+    "data_source": "Dispar Halmahera Utara (2022); OSM; Overture Places/Meta (Dec 2026); Kemenkes (2026).",
+    "grid_step": 0.5
+  }
+]

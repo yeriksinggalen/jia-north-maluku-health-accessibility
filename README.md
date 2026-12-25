@@ -17,3 +17,7 @@ This public companion provides study-location facts, author-derived point-level 
 Halmahera Utara: archived SISParnas 2026 returned no destination records; both facility maps are marked not assessed, showing two hospitals and eight matched Puskesmas as context only.
 
 [Separate Halmahera Utara local-government supplement](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#halut-supplement): 73 listed records, 3 on-land matched road-screen candidates, 8 context-only locations, 62 unresolved positions and four finite service routes. Not pooled with SISParnas 2026.
+
+## Standardized cartographic layouts
+
+[Original manuscript and district QGIS maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#figures), [D001–D101 numbered destination index](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#destination-map-index), [22 nearest-facility route maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes) and [3 local inventory/supplementary route maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#halut-supplement) share a standardized QGIS layout. The archived muted OSM-derived vector context is not live tile imagery. Open indicative geoBoundaries context is supplied as a licensed filtered derivative, distinct from restricted original BIG analytic geometry. View [map source and license notes](assets/maps/Map%20Source%20and%20License.md) and [cartographic input notes](data/cartography/README.md).
