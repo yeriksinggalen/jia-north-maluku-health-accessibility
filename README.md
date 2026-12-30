@@ -21,3 +21,8 @@ Halmahera Utara: archived SISParnas 2026 returned no destination records; both f
 ## Standardized cartographic layouts
 
 [Original manuscript and district QGIS maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#figures), [D001–D101 numbered destination index](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#destination-map-index), [22 nearest-facility route maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#nearest-routes) and [3 local inventory/supplementary route maps](https://yeriksinggalen.github.io/jia-north-maluku-health-accessibility/#halut-supplement) share a standardized double-frame QGIS layout with a boxed right-side information panel. The archived muted OSM-derived vector context is not live tile imagery. Open indicative geoBoundaries context is supplied as a licensed filtered derivative, distinct from restricted original BIG analytic geometry. View [map source and license notes](assets/maps/Map%20Source%20and%20License.md) and [cartographic input notes](data/cartography/README.md).
+
+
+## Public evidence compendium
+
+[Preview and freely download the public appendix PDF](appendix/public-evidence-compendium.pdf). It maps appendix categories to public source-derived outputs; the original confidential reviewer files and protected third-party evidence are excluded.
